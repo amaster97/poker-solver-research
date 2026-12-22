@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 370" width="960" height="370" role="img" aria-labelledby="head detail">
+<title id="head">How much did hand values change?</title>
+<desc id="detail">Each row shows all 70 mean absolute changes in hand value from a 20,000-iteration DCFR solve. All check-down values are larger than all 1% QRE values. Changes are measured in big blinds on a logarithmic scale.</desc>
+<rect width="960" height="370" rx="15" fill="#10252b"/>
+<g font-family="Arial, Helvetica, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="30" y="39" fill="#f3f3e8" font-size="23" font-weight="700">How much did hand values change?</text>
+<text x="30" y="66" fill="#b4cfce" font-size="16" >35 rivers × 2 seats   /   4 BB pots   /   reference of 20,000 DCFR iterations</text>
+<text x="874" y="73" fill="#b4cfce" font-size="13" font-weight="700" letter-spacing="1.6" text-anchor="middle">MEDIAN</text>
+<path stroke="#335054" stroke-width="1" d="M190.00 87V302"/>
+<text x="190.00" y="324" fill="#c0d7d7" font-size="14" text-anchor="middle">0.002</text>
+<path stroke="#335054" stroke-width="1" d="M276.99 87V302"/>
+<text x="276.99" y="324" fill="#c0d7d7" font-size="14" text-anchor="middle">0.005</text>
+<path stroke="#335054" stroke-width="1" d="M342.80 87V302"/>
+<text x="342.80" y="324" fill="#c0d7d7" font-size="14" text-anchor="middle">0.01</text>
+<path stroke="#335054" stroke-width="1" d="M408.60 87V302"/>
+<text x="408.60" y="324" fill="#c0d7d7" font-size="14" text-anchor="middle">0.02</text>
+<path stroke="#335054" stroke-width="1" d="M495.59 87V302"/>
+<text x="495.59" y="324" fill="#c0d7d7" font-size="14" text-anchor="middle">0.05</text>
+<path stroke="#335054" stroke-width="1" d="M561.40 87V302"/>
+<text x="561.40" y="324" fill="#c0d7d7" font-size="14" text-anchor="middle">0.1</text>
+<path stroke="#335054" stroke-width="1" d="M627.20 87V302"/>
+<text x="627.20" y="324" fill="#c0d7d7" font-size="14" text-anchor="middle">0.2</text>
+<path stroke="#335054" stroke-width="1" d="M714.19 87V302"/>
+<text x="714.19" y="324" fill="#c0d7d7" font-size="14" text-anchor="middle">0.5</text>
+<path stroke="#335054" stroke-width="1" d="M780.00 87V302"/>
+<text x="780.00" y="324" fill="#c0d7d7" font-size="14" text-anchor="middle">1</text>
+<text x="485" y="352" fill="#b4cfce" font-size="15" text-anchor="middle">Mean absolute change per hand  ·  BB, log scale</text>
+<text x="30" y="129" fill="#f3f3e8" font-size="18" font-weight="700">Check down</text>
+<text x="874" y="130" fill="#ffb880" font-size="22" font-weight="700" text-anchor="middle">0.4808</text>
+<g fill="#ffb880">
+<circle cx="597.74" cy="123.00" r="2.6"><title>AhKsTs4cQd · SB · 0.146645 BB</title></circle>
+<circle cx="621.31" cy="123.00" r="2.6"><title>AhKsTs4cQd · BB · 0.187956 BB</title></circle>
+<circle cx="643.78" cy="123.00" r="2.6"><title>6d4h3sKc7c · SB · 0.238158 BB</title></circle>
+<circle cx="648.75" cy="128.60" r="2.6"><title>AhKsTs4cKh · BB · 0.250960 BB</title></circle>
+<circle cx="654.87" cy="123.00" r="2.6"><title>QhJhTh2c7h · BB · 0.267666 BB</title></circle>
+<circle cx="665.61" cy="123.00" r="2.6"><title>9s6s6hJdQh · SB · 0.299725 BB</title></circle>
+<circle cx="667.42" cy="128.60" r="2.6"><title>JcTd9s4hQs · BB · 0.305478 BB</title></circle>
+<circle cx="669.66" cy="117.40" r="2.6"><title>AhKsTs4c9c · BB · 0.312774 BB</title></circle>
+<circle cx="678.64" cy="123.00" r="2.6"><title>AhKsTs4c2d · BB · 0.343818 BB</title></circle>
+<circle cx="682.10" cy="128.60" r="2.6"><title>QhJhTh2cAs · BB · 0.356573 BB</title></circle>
+<circle cx="683.96" cy="117.40" r="2.6"><title>6d4h3sKcKd · BB · 0.363628 BB</title></circle>
+<circle cx="683.99" cy="134.20" r="2.6"><title>Js8s5s2hAs · SB · 0.363757 BB</title></circle>
+<circle cx="684.96" cy="123.00" r="2.6"><title>6d4h3sKcAd · BB · 0.367477 BB</title></circle>
+<circle cx="685.12" cy="111.80" r="2.6"><title>QhJhTh2c9d · BB · 0.368120 BB</title></circle>
+<circle cx="685.62" cy="139.80" r="2.6"><title>9s6s6hJd9d · BB · 0.370053 BB</title></circle>
+<circle cx="686.21" cy="106.20" r="2.6"><title>Kd9h2s5c8d · SB · 0.372338 BB</title></circle>
+<circle cx="686.61" cy="145.40" r="2.6"><title>9s6s6hJd9h · BB · 0.373919 BB</title></circle>
+<circle cx="686.74" cy="100.60" r="2.6"><title>QhJhTh2cKh · BB · 0.374449 BB</title></circle>
+<circle cx="688.72" cy="128.60" r="2.6"><title>JcTd9s4hKc · BB · 0.382339 BB</title></circle>
+<circle cx="690.09" cy="117.40" r="2.6"><title>AhKsTs4c5s · BB · 0.387905 BB</title></circle>
+<circle cx="693.00" cy="123.00" r="2.6"><title>9s6s6hJdQh · BB · 0.399966 BB</title></circle>
+<circle cx="694.37" cy="128.60" r="2.6"><title>QhJhTh2cAs · SB · 0.405774 BB</title></circle>
+<circle cx="695.80" cy="117.40" r="2.6"><title>Js8s5s2hTs · SB · 0.411937 BB</title></circle>
+<circle cx="695.93" cy="134.20" r="2.6"><title>JcTd9s4hQs · SB · 0.412514 BB</title></circle>
+<circle cx="697.78" cy="111.80" r="2.6"><title>QhJhTh2c9d · SB · 0.420613 BB</title></circle>
+<circle cx="698.72" cy="123.00" r="2.6"><title>Kd9h2s5cAd · BB · 0.424786 BB</title></circle>
+<circle cx="699.74" cy="139.80" r="2.6"><title>JcTd9s4h7c · SB · 0.429397 BB</title></circle>
+<circle cx="702.08" cy="128.60" r="2.6"><title>6d4h3sKc9d · SB · 0.440099 BB</title></circle>
+<circle cx="705.74" cy="123.00" r="2.6"><title>9s6s6hJd8d · BB · 0.457389 BB</title></circle>
+<circle cx="708.92" cy="128.60" r="2.6"><title>9s6s6hJd9h · SB · 0.472955 BB</title></circle>
+<circle cx="709.33" cy="117.40" r="2.6"><title>9s6s6hJd8d · SB · 0.475017 BB</title></circle>
+<circle cx="709.49" cy="134.20" r="2.6"><title>JcTd9s4hKc · SB · 0.475822 BB</title></circle>
+<circle cx="709.64" cy="111.80" r="2.6"><title>9s6s6hJd9d · SB · 0.476590 BB</title></circle>
+<circle cx="710.20" cy="139.80" r="2.6"><title>6d4h3sKc2h · BB · 0.479415 BB</title></circle>
+<circle cx="710.44" cy="106.20" r="2.6"><title>9s6s6hJd3c · BB · 0.480611 BB</title></circle>
+<circle cx="710.50" cy="145.40" r="2.6"><title>JcTd9s4hJd · SB · 0.480915 BB</title></circle>
+<circle cx="710.82" cy="100.60" r="2.6"><title>JcTd9s4hJd · BB · 0.482550 BB</title></circle>
+<circle cx="711.05" cy="151.00" r="2.6"><title>Kd9h2s5cJs · BB · 0.483718 BB</title></circle>
+<circle cx="711.74" cy="123.00" r="2.6"><title>AhKsTs4c9c · SB · 0.487227 BB</title></circle>
+<circle cx="715.07" cy="128.60" r="2.6"><title>QhJhTh2cKh · SB · 0.504607 BB</title></circle>
+<circle cx="715.07" cy="117.40" r="2.6"><title>9s6s6hJd3c · SB · 0.504626 BB</title></circle>
+<circle cx="719.29" cy="123.00" r="2.6"><title>Js8s5s2hAs · BB · 0.527554 BB</title></circle>
+<circle cx="720.46" cy="134.20" r="2.6"><title>JcTd9s4h3s · SB · 0.534130 BB</title></circle>
+<circle cx="721.67" cy="128.60" r="2.6"><title>JcTd9s4h7c · BB · 0.540948 BB</title></circle>
+<circle cx="721.68" cy="117.40" r="2.6"><title>AhKsTs4c5s · SB · 0.541013 BB</title></circle>
+<circle cx="722.93" cy="111.80" r="2.6"><title>6d4h3sKc7c · BB · 0.548163 BB</title></circle>
+<circle cx="723.29" cy="139.80" r="2.6"><title>Kd9h2s5c8d · BB · 0.550256 BB</title></circle>
+<circle cx="725.45" cy="123.00" r="2.6"><title>Kd9h2s5c6c · SB · 0.562949 BB</title></circle>
+<circle cx="726.23" cy="134.20" r="2.6"><title>Kd9h2s5c4d · BB · 0.567551 BB</title></circle>
+<circle cx="726.68" cy="106.20" r="2.6"><title>JcTd9s4h3s · BB · 0.570304 BB</title></circle>
+<circle cx="727.38" cy="128.60" r="2.6"><title>6d4h3sKc9d · BB · 0.574507 BB</title></circle>
+<circle cx="727.42" cy="117.40" r="2.6"><title>Kd9h2s5c6c · BB · 0.574748 BB</title></circle>
+<circle cx="728.14" cy="145.40" r="2.6"><title>Js8s5s2hTs · BB · 0.579116 BB</title></circle>
+<circle cx="729.42" cy="111.80" r="2.6"><title>Kd9h2s5cAd · SB · 0.586971 BB</title></circle>
+<circle cx="730.01" cy="139.80" r="2.6"><title>QhJhTh2c7h · SB · 0.590631 BB</title></circle>
+<circle cx="730.29" cy="100.60" r="2.6"><title>6d4h3sKcAd · SB · 0.592375 BB</title></circle>
+<circle cx="730.48" cy="151.00" r="2.6"><title>Js8s5s2h6c · SB · 0.593548 BB</title></circle>
+<circle cx="730.48" cy="95.00" r="2.6"><title>Js8s5s2h6h · SB · 0.593557 BB</title></circle>
+<circle cx="732.64" cy="123.00" r="2.6"><title>QhJhTh2c2d · BB · 0.607244 BB</title></circle>
+<circle cx="734.14" cy="128.60" r="2.6"><title>Kd9h2s5cJs · SB · 0.616898 BB</title></circle>
+<circle cx="734.19" cy="117.40" r="2.6"><title>Kd9h2s5c4d · SB · 0.617221 BB</title></circle>
+<circle cx="737.38" cy="134.20" r="2.6"><title>QhJhTh2c2d · SB · 0.638339 BB</title></circle>
+<circle cx="739.93" cy="123.00" r="2.6"><title>AhKsTs4cKh · SB · 0.655717 BB</title></circle>
+<circle cx="745.11" cy="128.60" r="2.6"><title>Js8s5s2h6c · BB · 0.692482 BB</title></circle>
+<circle cx="745.11" cy="117.40" r="2.6"><title>Js8s5s2h6h · BB · 0.692490 BB</title></circle>
+<circle cx="747.56" cy="123.00" r="2.6"><title>6d4h3sKc2h · SB · 0.710579 BB</title></circle>
+<circle cx="753.77" cy="123.00" r="2.6"><title>6d4h3sKcKd · SB · 0.758592 BB</title></circle>
+<circle cx="754.55" cy="128.60" r="2.6"><title>Js8s5s2h2d · BB · 0.764867 BB</title></circle>
+<circle cx="756.82" cy="117.40" r="2.6"><title>Js8s5s2h2d · SB · 0.783363 BB</title></circle>
+<circle cx="761.89" cy="123.00" r="2.6"><title>AhKsTs4c2d · SB · 0.826296 BB</title></circle>
+</g>
+<text x="30" y="200" fill="#f3f3e8" font-size="18" font-weight="700">1% QRE</text>
+<text x="874" y="201" fill="#66dec5" font-size="22" font-weight="700" text-anchor="middle">0.0252</text>
+<g fill="#66dec5">
+<circle cx="364.35" cy="194.00" r="2.6"><title>Kd9h2s5cAd · SB · 0.012549 BB</title></circle>
+<circle cx="368.90" cy="199.60" r="2.6"><title>Kd9h2s5c8d · SB · 0.013165 BB</title></circle>
+<circle cx="374.09" cy="194.00" r="2.6"><title>Js8s5s2hTs · SB · 0.013904 BB</title></circle>
+<circle cx="377.17" cy="199.60" r="2.6"><title>AhKsTs4c5s · SB · 0.014362 BB</title></circle>
+<circle cx="380.11" cy="194.00" r="2.6"><title>6d4h3sKcKd · SB · 0.014815 BB</title></circle>
+<circle cx="381.10" cy="188.40" r="2.6"><title>9s6s6hJdQh · SB · 0.014970 BB</title></circle>
+<circle cx="384.86" cy="199.60" r="2.6"><title>9s6s6hJd3c · SB · 0.015574 BB</title></circle>
+<circle cx="392.69" cy="194.00" r="2.6"><title>AhKsTs4cQd · BB · 0.016914 BB</title></circle>
+<circle cx="394.67" cy="199.60" r="2.6"><title>Kd9h2s5c4d · BB · 0.017270 BB</title></circle>
+<circle cx="397.75" cy="188.40" r="2.6"><title>6d4h3sKc9d · BB · 0.017839 BB</title></circle>
+<circle cx="398.66" cy="194.00" r="2.6"><title>AhKsTs4cQd · SB · 0.018011 BB</title></circle>
+<circle cx="401.46" cy="199.60" r="2.6"><title>JcTd9s4h7c · SB · 0.018551 BB</title></circle>
+<circle cx="404.53" cy="194.00" r="2.6"><title>QhJhTh2cKh · SB · 0.019160 BB</title></circle>
+<circle cx="406.26" cy="188.40" r="2.6"><title>JcTd9s4h3s · BB · 0.019512 BB</title></circle>
+<circle cx="407.57" cy="199.60" r="2.6"><title>9s6s6hJd3c · BB · 0.019784 BB</title></circle>
+<circle cx="409.21" cy="205.20" r="2.6"><title>Kd9h2s5c8d · BB · 0.020128 BB</title></circle>
+<circle cx="411.75" cy="194.00" r="2.6"><title>JcTd9s4hKc · BB · 0.020675 BB</title></circle>
+<circle cx="413.22" cy="199.60" r="2.6"><title>6d4h3sKcKd · BB · 0.020996 BB</title></circle>
+<circle cx="414.88" cy="188.40" r="2.6"><title>JcTd9s4h7c · BB · 0.021367 BB</title></circle>
+<circle cx="415.17" cy="205.20" r="2.6"><title>QhJhTh2c2d · SB · 0.021432 BB</title></circle>
+<circle cx="415.77" cy="182.80" r="2.6"><title>AhKsTs4c2d · BB · 0.021568 BB</title></circle>
+<circle cx="415.91" cy="210.80" r="2.6"><title>QhJhTh2cKh · BB · 0.021601 BB</title></circle>
+<circle cx="417.26" cy="194.00" r="2.6"><title>Js8s5s2h2d · SB · 0.021911 BB</title></circle>
+<circle cx="418.69" cy="177.20" r="2.6"><title>Js8s5s2h6c · SB · 0.022243 BB</title></circle>
+<circle cx="418.75" cy="199.60" r="2.6"><title>Js8s5s2h6h · SB · 0.022257 BB</title></circle>
+<circle cx="418.95" cy="216.40" r="2.6"><title>JcTd9s4hQs · BB · 0.022304 BB</title></circle>
+<circle cx="420.57" cy="188.40" r="2.6"><title>QhJhTh2cAs · BB · 0.022687 BB</title></circle>
+<circle cx="420.71" cy="205.20" r="2.6"><title>JcTd9s4h3s · SB · 0.022720 BB</title></circle>
+<circle cx="421.01" cy="171.60" r="2.6"><title>9s6s6hJd8d · BB · 0.022791 BB</title></circle>
+<circle cx="423.54" cy="194.00" r="2.6"><title>QhJhTh2c7h · BB · 0.023407 BB</title></circle>
+<circle cx="424.36" cy="199.60" r="2.6"><title>AhKsTs4c9c · BB · 0.023611 BB</title></circle>
+<circle cx="426.46" cy="188.40" r="2.6"><title>Kd9h2s5cAd · BB · 0.024140 BB</title></circle>
+<circle cx="426.85" cy="205.20" r="2.6"><title>9s6s6hJdQh · BB · 0.024240 BB</title></circle>
+<circle cx="428.29" cy="182.80" r="2.6"><title>Kd9h2s5c6c · BB · 0.024609 BB</title></circle>
+<circle cx="430.63" cy="194.00" r="2.6"><title>Js8s5s2h6c · BB · 0.025223 BB</title></circle>
+<circle cx="430.63" cy="199.60" r="2.6"><title>Js8s5s2h6h · BB · 0.025223 BB</title></circle>
+<circle cx="430.82" cy="210.80" r="2.6"><title>Js8s5s2hAs · BB · 0.025272 BB</title></circle>
+<circle cx="431.25" cy="177.20" r="2.6"><title>JcTd9s4hJd · BB · 0.025388 BB</title></circle>
+<circle cx="431.51" cy="216.40" r="2.6"><title>6d4h3sKcAd · BB · 0.025457 BB</title></circle>
+<circle cx="432.81" cy="188.40" r="2.6"><title>AhKsTs4c5s · BB · 0.025808 BB</title></circle>
+<circle cx="433.29" cy="205.20" r="2.6"><title>AhKsTs4cKh · BB · 0.025938 BB</title></circle>
+<circle cx="436.77" cy="194.00" r="2.6"><title>JcTd9s4hJd · SB · 0.026909 BB</title></circle>
+<circle cx="437.59" cy="199.60" r="2.6"><title>Kd9h2s5cJs · BB · 0.027143 BB</title></circle>
+<circle cx="437.63" cy="182.80" r="2.6"><title>QhJhTh2cAs · SB · 0.027154 BB</title></circle>
+<circle cx="440.69" cy="188.40" r="2.6"><title>QhJhTh2c2d · BB · 0.028044 BB</title></circle>
+<circle cx="442.92" cy="194.00" r="2.6"><title>QhJhTh2c7h · SB · 0.028710 BB</title></circle>
+<circle cx="442.98" cy="205.20" r="2.6"><title>9s6s6hJd8d · SB · 0.028726 BB</title></circle>
+<circle cx="444.70" cy="199.60" r="2.6"><title>9s6s6hJd9h · BB · 0.029253 BB</title></circle>
+<circle cx="445.75" cy="182.80" r="2.6"><title>9s6s6hJd9h · SB · 0.029578 BB</title></circle>
+<circle cx="446.44" cy="188.40" r="2.6"><title>9s6s6hJd9d · BB · 0.029794 BB</title></circle>
+<circle cx="448.96" cy="194.00" r="2.6"><title>QhJhTh2c9d · BB · 0.030595 BB</title></circle>
+<circle cx="449.17" cy="205.20" r="2.6"><title>QhJhTh2c9d · SB · 0.030661 BB</title></circle>
+<circle cx="449.42" cy="210.80" r="2.6"><title>9s6s6hJd9d · SB · 0.030744 BB</title></circle>
+<circle cx="455.33" cy="194.00" r="2.6"><title>Kd9h2s5c4d · SB · 0.032717 BB</title></circle>
+<circle cx="455.76" cy="199.60" r="2.6"><title>6d4h3sKc2h · SB · 0.032867 BB</title></circle>
+<circle cx="457.93" cy="188.40" r="2.6"><title>Js8s5s2hTs · BB · 0.033626 BB</title></circle>
+<circle cx="458.77" cy="205.20" r="2.6"><title>6d4h3sKc7c · BB · 0.033926 BB</title></circle>
+<circle cx="461.22" cy="194.00" r="2.6"><title>6d4h3sKc9d · SB · 0.034814 BB</title></circle>
+<circle cx="463.82" cy="199.60" r="2.6"><title>6d4h3sKc7c · SB · 0.035777 BB</title></circle>
+<circle cx="465.49" cy="188.40" r="2.6"><title>AhKsTs4cKh · SB · 0.036413 BB</title></circle>
+<circle cx="472.90" cy="194.00" r="2.6"><title>6d4h3sKcAd · SB · 0.039371 BB</title></circle>
+<circle cx="476.96" cy="199.60" r="2.6"><title>JcTd9s4hQs · SB · 0.041091 BB</title></circle>
+<circle cx="479.47" cy="194.00" r="2.6"><title>Js8s5s2hAs · SB · 0.042190 BB</title></circle>
+<circle cx="482.15" cy="188.40" r="2.6"><title>Kd9h2s5c6c · SB · 0.043397 BB</title></circle>
+<circle cx="482.64" cy="199.60" r="2.6"><title>Kd9h2s5cJs · SB · 0.043621 BB</title></circle>
+<circle cx="484.26" cy="205.20" r="2.6"><title>JcTd9s4hKc · SB · 0.044376 BB</title></circle>
+<circle cx="493.28" cy="194.00" r="2.6"><title>AhKsTs4c2d · SB · 0.048799 BB</title></circle>
+<circle cx="527.04" cy="194.00" r="2.6"><title>AhKsTs4c9c · SB · 0.069635 BB</title></circle>
+<circle cx="527.73" cy="199.60" r="2.6"><title>6d4h3sKc2h · BB · 0.070140 BB</title></circle>
+<circle cx="547.83" cy="194.00" r="2.6"><title>Js8s5s2h2d · BB · 0.086684 BB</title></circle>
+</g>
+<text x="30" y="271" fill="#f3f3e8" font-size="18" font-weight="700">Earlier stop</text>
+<text x="874" y="272" fill="#a2c2fe" font-size="22" font-weight="700" text-anchor="middle">0.0054</text>
+<g fill="#a2c2fe">
+<circle cx="205.13" cy="265.00" r="2.6"><title>6d4h3sKc2h · SB · 0.002345 BB</title></circle>
+<circle cx="217.29" cy="265.00" r="2.6"><title>Js8s5s2hAs · BB · 0.002666 BB</title></circle>
+<circle cx="221.61" cy="270.60" r="2.6"><title>QhJhTh2c7h · BB · 0.002790 BB</title></circle>
+<circle cx="222.93" cy="265.00" r="2.6"><title>JcTd9s4hKc · SB · 0.002829 BB</title></circle>
+<circle cx="235.23" cy="265.00" r="2.6"><title>Js8s5s2h6h · SB · 0.003220 BB</title></circle>
+<circle cx="236.25" cy="270.60" r="2.6"><title>6d4h3sKcAd · SB · 0.003255 BB</title></circle>
+<circle cx="237.22" cy="259.40" r="2.6"><title>Kd9h2s5cJs · BB · 0.003289 BB</title></circle>
+<circle cx="241.64" cy="265.00" r="2.6"><title>JcTd9s4hQs · SB · 0.003446 BB</title></circle>
+<circle cx="242.53" cy="270.60" r="2.6"><title>AhKsTs4cQd · BB · 0.003478 BB</title></circle>
+<circle cx="242.85" cy="259.40" r="2.6"><title>9s6s6hJd9d · SB · 0.003490 BB</title></circle>
+<circle cx="244.14" cy="276.20" r="2.6"><title>Js8s5s2h6c · SB · 0.003537 BB</title></circle>
+<circle cx="252.97" cy="265.00" r="2.6"><title>6d4h3sKcAd · BB · 0.003882 BB</title></circle>
+<circle cx="255.78" cy="270.60" r="2.6"><title>Kd9h2s5c4d · BB · 0.003999 BB</title></circle>
+<circle cx="258.64" cy="265.00" r="2.6"><title>9s6s6hJd3c · SB · 0.004121 BB</title></circle>
+<circle cx="260.21" cy="259.40" r="2.6"><title>QhJhTh2cKh · BB · 0.004190 BB</title></circle>
+<circle cx="261.25" cy="276.20" r="2.6"><title>AhKsTs4cKh · BB · 0.004236 BB</title></circle>
+<circle cx="265.35" cy="265.00" r="2.6"><title>6d4h3sKc9d · BB · 0.004423 BB</title></circle>
+<circle cx="267.36" cy="270.60" r="2.6"><title>AhKsTs4cQd · SB · 0.004518 BB</title></circle>
+<circle cx="268.00" cy="259.40" r="2.6"><title>6d4h3sKc7c · BB · 0.004548 BB</title></circle>
+<circle cx="268.16" cy="276.20" r="2.6"><title>6d4h3sKcKd · BB · 0.004556 BB</title></circle>
+<circle cx="268.56" cy="253.80" r="2.6"><title>JcTd9s4hKc · BB · 0.004575 BB</title></circle>
+<circle cx="270.40" cy="281.80" r="2.6"><title>9s6s6hJdQh · SB · 0.004665 BB</title></circle>
+<circle cx="270.68" cy="248.20" r="2.6"><title>9s6s6hJd3c · BB · 0.004678 BB</title></circle>
+<circle cx="270.71" cy="287.40" r="2.6"><title>Kd9h2s5c8d · BB · 0.004680 BB</title></circle>
+<circle cx="272.20" cy="265.00" r="2.6"><title>Js8s5s2hTs · BB · 0.004754 BB</title></circle>
+<circle cx="276.10" cy="270.60" r="2.6"><title>JcTd9s4h7c · SB · 0.004953 BB</title></circle>
+<circle cx="276.19" cy="259.40" r="2.6"><title>JcTd9s4h7c · BB · 0.004958 BB</title></circle>
+<circle cx="276.61" cy="276.20" r="2.6"><title>JcTd9s4h3s · SB · 0.004980 BB</title></circle>
+<circle cx="277.74" cy="265.00" r="2.6"><title>Kd9h2s5cAd · BB · 0.005040 BB</title></circle>
+<circle cx="279.28" cy="253.80" r="2.6"><title>QhJhTh2cAs · BB · 0.005122 BB</title></circle>
+<circle cx="279.34" cy="281.80" r="2.6"><title>JcTd9s4h3s · BB · 0.005126 BB</title></circle>
+<circle cx="279.70" cy="248.20" r="2.6"><title>JcTd9s4hJd · BB · 0.005145 BB</title></circle>
+<circle cx="279.89" cy="287.40" r="2.6"><title>AhKsTs4c2d · BB · 0.005155 BB</title></circle>
+<circle cx="280.57" cy="242.60" r="2.6"><title>QhJhTh2cKh · SB · 0.005192 BB</title></circle>
+<circle cx="281.59" cy="293.00" r="2.6"><title>Js8s5s2hAs · SB · 0.005248 BB</title></circle>
+<circle cx="288.13" cy="265.00" r="2.6"><title>6d4h3sKc9d · SB · 0.005622 BB</title></circle>
+<circle cx="293.67" cy="265.00" r="2.6"><title>Kd9h2s5c6c · BB · 0.005960 BB</title></circle>
+<circle cx="299.14" cy="270.60" r="2.6"><title>QhJhTh2c9d · BB · 0.006314 BB</title></circle>
+<circle cx="301.79" cy="265.00" r="2.6"><title>Kd9h2s5cAd · SB · 0.006492 BB</title></circle>
+<circle cx="303.97" cy="259.40" r="2.6"><title>9s6s6hJdQh · BB · 0.006643 BB</title></circle>
+<circle cx="305.27" cy="270.60" r="2.6"><title>AhKsTs4c9c · BB · 0.006735 BB</title></circle>
+<circle cx="305.68" cy="276.20" r="2.6"><title>6d4h3sKc7c · SB · 0.006764 BB</title></circle>
+<circle cx="306.56" cy="253.80" r="2.6"><title>Js8s5s2hTs · SB · 0.006827 BB</title></circle>
+<circle cx="308.51" cy="265.00" r="2.6"><title>JcTd9s4hJd · SB · 0.006969 BB</title></circle>
+<circle cx="308.63" cy="281.80" r="2.6"><title>AhKsTs4c5s · BB · 0.006977 BB</title></circle>
+<circle cx="308.92" cy="248.20" r="2.6"><title>Js8s5s2h2d · SB · 0.006999 BB</title></circle>
+<circle cx="310.02" cy="259.40" r="2.6"><title>Js8s5s2h2d · BB · 0.007080 BB</title></circle>
+<circle cx="313.48" cy="270.60" r="2.6"><title>9s6s6hJd8d · BB · 0.007343 BB</title></circle>
+<circle cx="313.60" cy="276.20" r="2.6"><title>Js8s5s2h6h · BB · 0.007352 BB</title></circle>
+<circle cx="315.68" cy="265.00" r="2.6"><title>JcTd9s4hQs · BB · 0.007515 BB</title></circle>
+<circle cx="317.63" cy="259.40" r="2.6"><title>Js8s5s2h6c · BB · 0.007671 BB</title></circle>
+<circle cx="320.24" cy="270.60" r="2.6"><title>Kd9h2s5c6c · SB · 0.007886 BB</title></circle>
+<circle cx="327.27" cy="265.00" r="2.6"><title>QhJhTh2cAs · SB · 0.008491 BB</title></circle>
+<circle cx="329.67" cy="270.60" r="2.6"><title>9s6s6hJd9h · BB · 0.008709 BB</title></circle>
+<circle cx="334.79" cy="265.00" r="2.6"><title>QhJhTh2c2d · SB · 0.009192 BB</title></circle>
+<circle cx="335.05" cy="259.40" r="2.6"><title>9s6s6hJd9d · BB · 0.009217 BB</title></circle>
+<circle cx="348.06" cy="265.00" r="2.6"><title>Kd9h2s5c4d · SB · 0.010570 BB</title></circle>
+<circle cx="350.38" cy="270.60" r="2.6"><title>QhJhTh2c2d · BB · 0.010831 BB</title></circle>
+<circle cx="354.10" cy="265.00" r="2.6"><title>9s6s6hJd8d · SB · 0.011264 BB</title></circle>
+<circle cx="355.48" cy="259.40" r="2.6"><title>AhKsTs4c5s · SB · 0.011429 BB</title></circle>
+<circle cx="358.99" cy="270.60" r="2.6"><title>QhJhTh2c7h · SB · 0.011860 BB</title></circle>
+<circle cx="361.96" cy="265.00" r="2.6"><title>9s6s6hJd9h · SB · 0.012237 BB</title></circle>
+<circle cx="364.01" cy="259.40" r="2.6"><title>AhKsTs4c9c · SB · 0.012503 BB</title></circle>
+<circle cx="365.54" cy="270.60" r="2.6"><title>Kd9h2s5c8d · SB · 0.012707 BB</title></circle>
+<circle cx="367.55" cy="265.00" r="2.6"><title>QhJhTh2c9d · SB · 0.012978 BB</title></circle>
+<circle cx="375.55" cy="265.00" r="2.6"><title>Kd9h2s5cJs · SB · 0.014119 BB</title></circle>
+<circle cx="387.55" cy="265.00" r="2.6"><title>AhKsTs4cKh · SB · 0.016023 BB</title></circle>
+<circle cx="396.75" cy="265.00" r="2.6"><title>6d4h3sKcKd · SB · 0.017653 BB</title></circle>
+<circle cx="407.91" cy="265.00" r="2.6"><title>6d4h3sKc2h · BB · 0.019856 BB</title></circle>
+<circle cx="412.68" cy="270.60" r="2.6"><title>AhKsTs4c2d · SB · 0.020879 BB</title></circle>
+</g>
+</g></svg>

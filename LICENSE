@@ -1,0 +1,57 @@
+Poker Solver Lab Noncommercial License 1.0
+
+Copyright (c) 2026 Adam Shen. All rights reserved except as granted below.
+
+1. Scope
+
+This license covers the original code, documentation, figures, tests and
+sample data in this repository (the Materials) to the extent Adam Shen
+(the Licensor) owns the rights in them. It applies to the Materials in
+source or compiled form, in whole or in part, including when modified or
+incorporated into another work.
+
+2. Permission for noncommercial use
+
+The Licensor grants you a worldwide, royalty-free, nonexclusive license
+to read, run, copy, study, test and modify the Materials for noncommercial
+purposes, including research, education and personal study. You may
+publish research findings and benchmarks from such use.
+
+You may share the Materials and your modifications for free for those
+purposes. Include this license, the copyright notice and applicable
+third-party notices with every copy, clearly identify your changes and
+keep the Materials under these terms. You may not offer downstream users
+any broader rights in the Materials.
+
+3. No sale or commercial use
+
+No permission is granted to sell, resell, rent, license for a fee or
+otherwise exchange the Materials or access to them for compensation,
+whether alone or in a bundle. This applies even if you also make the
+source available for free.
+
+You may not use the Materials to develop, train, test, provide, operate
+or promote a commercial product or service. This includes commercial
+software, hosted solvers, APIs, paid coaching tools, subscriptions and
+advertising-supported services. It also includes using the Materials to
+generate charts, strategies, training data or models for sale or for use
+in any commercial product or service. These limits apply to every user
+and organization. Any exception requires separate written permission
+from the Licensor.
+
+4. Other rights
+
+This license leaves intact rights granted separately, including rights
+in earlier versions received under other licenses. Third-party materials
+remain subject to their own terms. Nothing here restricts rights that
+apply independently of this license, such as fair use. No ownership of
+mathematical methods or facts is claimed.
+
+5. Termination and disclaimer
+
+The permissions above are conditional on compliance with these terms
+and end automatically on violation. The Materials are provided as is,
+without warranty of any kind, including merchantability, fitness for a
+particular purpose, accuracy or noninfringement. To the fullest extent
+permitted by law the Licensor has no liability for claims, losses or
+damages arising from the Materials or their use.

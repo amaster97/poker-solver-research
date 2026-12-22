@@ -1,0 +1,11 @@
+{
+  "board": "Td9d4s2cJh",
+  "pot_bb": 10,
+  "stack_bb": 45,
+  "bets": [0.5, 1.0],
+  "raises": [3.0],
+  "max_raises": 1,
+  "all_in": true,
+  "ip": "uniform",
+  "oop": "uniform"
+}

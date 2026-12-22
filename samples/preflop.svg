@@ -1,0 +1,1504 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 534" width="960" height="534" role="img" aria-labelledby="head detail">
+<title id="head">Two preflop decisions at 100 big blinds</title>
+<desc id="detail">The left grid shows the opening strategy. The right shows the big blind response to a limp. The width of each color is the action frequency. Suited hands are above the diagonal. Intermediate strategies averaged over 25,000 iterations with a 12-flop fit.</desc>
+<rect x="0" y="0" width="960" height="534" fill="#10252b" rx="15"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="37" fill="#f3f3e8" font-size="22" font-weight="700">100 BB   /   Heads-up hold’em</text>
+<text x="929" y="36" fill="#abcdca" font-size="13" letter-spacing="1.65" text-anchor="end" font-weight="700">INTERMEDIATE STRATEGIES</text>
+<rect x="30" y="58" width="15" height="15" fill="#83939e" rx="2"/>
+<text x="53" y="71" fill="#f3f3e8" font-size="16" >Fold</text>
+<rect x="121" y="58" width="15" height="15" fill="#8ae2cb" rx="2"/>
+<text x="144" y="71" fill="#f3f3e8" font-size="16" >Limp / check</text>
+<rect x="289" y="58" width="15" height="15" fill="#9bc7fb" rx="2"/>
+<text x="312" y="71" fill="#f3f3e8" font-size="16" >2 BB</text>
+<rect x="399" y="58" width="15" height="15" fill="#fcd47c" rx="2"/>
+<text x="422" y="71" fill="#f3f3e8" font-size="16" >3 BB</text>
+<rect x="508" y="58" width="15" height="15" fill="#ffa77f" rx="2"/>
+<text x="531" y="71" fill="#f3f3e8" font-size="16" >4 BB</text>
+<rect x="617" y="58" width="15" height="15" fill="#fa8686" rx="2"/>
+<text x="640" y="71" fill="#f3f3e8" font-size="16" >5 BB</text>
+<rect x="731" y="58" width="15" height="15" fill="#d5a1e7" rx="2"/>
+<text x="754" y="71" fill="#f3f3e8" font-size="16" >All-in</text>
+<text x="30" y="109" fill="#f3f3e8" font-size="19" font-weight="700">Small blind first to act</text>
+<g><title>AA · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="30.000" y="126" width="32.000" height="26" fill="#8ae2cb" />
+<text x="46" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">AA</text>
+</g>
+<g><title>AKs · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="64.000" y="126" width="32.000" height="26" fill="#8ae2cb" />
+<text x="80" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">AKs</text>
+</g>
+<g><title>AQs · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="98.000" y="126" width="32.000" height="26" fill="#8ae2cb" />
+<text x="114" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">AQs</text>
+</g>
+<g><title>AJs · fold &lt;0.01% · limp 17.17% · raise to 2 &lt;0.01% · raise to 3 82.83% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="132.000" y="126" width="5.495" height="26" fill="#8ae2cb" />
+<rect x="137.495" y="126" width="26.505" height="26" fill="#fcd47c" />
+<text x="148" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">AJs</text>
+</g>
+<g><title>ATs · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="166.000" y="126" width="32.000" height="26" fill="#8ae2cb" />
+<text x="182" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">ATs</text>
+</g>
+<g><title>A9s · fold &lt;0.01% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="200.000" y="126" width="32.000" height="26" fill="#fcd47c" />
+<text x="216" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A9s</text>
+</g>
+<g><title>A8s · fold &lt;0.01% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="234.000" y="126" width="32.000" height="26" fill="#fcd47c" />
+<text x="250" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A8s</text>
+</g>
+<g><title>A7s · fold &lt;0.01% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="268.000" y="126" width="32.000" height="26" fill="#fcd47c" />
+<text x="284" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A7s</text>
+</g>
+<g><title>A6s · fold &lt;0.01% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="302.000" y="126" width="32.000" height="26" fill="#fcd47c" />
+<text x="318" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A6s</text>
+</g>
+<g><title>A5s · fold &lt;0.01% · limp 26.13% · raise to 2 &lt;0.01% · raise to 3 73.87% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="336.000" y="126" width="8.361" height="26" fill="#8ae2cb" />
+<rect x="344.361" y="126" width="23.639" height="26" fill="#fcd47c" />
+<text x="352" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A5s</text>
+</g>
+<g><title>A4s · fold &lt;0.01% · limp 21.21% · raise to 2 &lt;0.01% · raise to 3 78.79% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="370.000" y="126" width="6.786" height="26" fill="#8ae2cb" />
+<rect x="376.786" y="126" width="25.214" height="26" fill="#fcd47c" />
+<text x="386" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A4s</text>
+</g>
+<g><title>A3s · fold &lt;0.01% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="404.000" y="126" width="32.000" height="26" fill="#fcd47c" />
+<text x="420" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A3s</text>
+</g>
+<g><title>A2s · fold &lt;0.01% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="438.000" y="126" width="32.000" height="26" fill="#fcd47c" />
+<text x="454" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A2s</text>
+</g>
+<g><title>AKo · fold &lt;0.01% · limp 4.45% · raise to 2 53.80% · raise to 3 41.74% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="30.000" y="154" width="1.426" height="26" fill="#8ae2cb" />
+<rect x="31.426" y="154" width="17.217" height="26" fill="#9bc7fb" />
+<rect x="48.642" y="154" width="13.358" height="26" fill="#fcd47c" />
+<text x="46" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">AKo</text>
+</g>
+<g><title>KK · fold &lt;0.01% · limp 0.19% · raise to 2 25.21% · raise to 3 74.60% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="64.000" y="154" width="0.060" height="26" fill="#8ae2cb" />
+<rect x="64.060" y="154" width="8.067" height="26" fill="#9bc7fb" />
+<rect x="72.127" y="154" width="23.873" height="26" fill="#fcd47c" />
+<text x="80" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">KK</text>
+</g>
+<g><title>KQs · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="98.000" y="154" width="32.000" height="26" fill="#8ae2cb" />
+<text x="114" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">KQs</text>
+</g>
+<g><title>KJs · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="132.000" y="154" width="32.000" height="26" fill="#8ae2cb" />
+<text x="148" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">KJs</text>
+</g>
+<g><title>KTs · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="166.000" y="154" width="32.000" height="26" fill="#8ae2cb" />
+<text x="182" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">KTs</text>
+</g>
+<g><title>K9s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="200.000" y="154" width="32.000" height="26" fill="#8ae2cb" />
+<text x="216" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K9s</text>
+</g>
+<g><title>K8s · fold &lt;0.01% · limp 54.02% · raise to 2 &lt;0.01% · raise to 3 45.98% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="234.000" y="154" width="17.285" height="26" fill="#8ae2cb" />
+<rect x="251.285" y="154" width="14.715" height="26" fill="#fcd47c" />
+<text x="250" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K8s</text>
+</g>
+<g><title>K7s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="268.000" y="154" width="32.000" height="26" fill="#8ae2cb" />
+<text x="284" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K7s</text>
+</g>
+<g><title>K6s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="302.000" y="154" width="32.000" height="26" fill="#8ae2cb" />
+<text x="318" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K6s</text>
+</g>
+<g><title>K5s · fold &lt;0.01% · limp 64.34% · raise to 2 3.97% · raise to 3 31.69% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="336.000" y="154" width="20.588" height="26" fill="#8ae2cb" />
+<rect x="356.588" y="154" width="1.272" height="26" fill="#9bc7fb" />
+<rect x="357.860" y="154" width="10.140" height="26" fill="#fcd47c" />
+<text x="352" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K5s</text>
+</g>
+<g><title>K4s · fold &lt;0.01% · limp 87.01% · raise to 2 &lt;0.01% · raise to 3 12.99% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="370.000" y="154" width="27.844" height="26" fill="#8ae2cb" />
+<rect x="397.844" y="154" width="4.156" height="26" fill="#fcd47c" />
+<text x="386" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K4s</text>
+</g>
+<g><title>K3s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="404.000" y="154" width="32.000" height="26" fill="#8ae2cb" />
+<text x="420" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K3s</text>
+</g>
+<g><title>K2s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="438.000" y="154" width="32.000" height="26" fill="#8ae2cb" />
+<text x="454" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K2s</text>
+</g>
+<g><title>AQo · fold &lt;0.01% · limp 41.16% · raise to 2 16.23% · raise to 3 42.62% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="30.000" y="182" width="13.170" height="26" fill="#8ae2cb" />
+<rect x="43.170" y="182" width="5.193" height="26" fill="#9bc7fb" />
+<rect x="48.363" y="182" width="13.637" height="26" fill="#fcd47c" />
+<text x="46" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">AQo</text>
+</g>
+<g><title>KQo · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="64.000" y="182" width="32.000" height="26" fill="#8ae2cb" />
+<text x="80" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">KQo</text>
+</g>
+<g><title>QQ · fold &lt;0.01% · limp 28.90% · raise to 2 65.34% · raise to 3 5.76% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="98.000" y="182" width="9.247" height="26" fill="#8ae2cb" />
+<rect x="107.247" y="182" width="20.910" height="26" fill="#9bc7fb" />
+<rect x="128.157" y="182" width="1.843" height="26" fill="#fcd47c" />
+<text x="114" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">QQ</text>
+</g>
+<g><title>QJs · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="132.000" y="182" width="32.000" height="26" fill="#8ae2cb" />
+<text x="148" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">QJs</text>
+</g>
+<g><title>QTs · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="166.000" y="182" width="32.000" height="26" fill="#8ae2cb" />
+<text x="182" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">QTs</text>
+</g>
+<g><title>Q9s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="200.000" y="182" width="32.000" height="26" fill="#8ae2cb" />
+<text x="216" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q9s</text>
+</g>
+<g><title>Q8s · fold &lt;0.01% · limp 39.19% · raise to 2 54.70% · raise to 3 6.11% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="234.000" y="182" width="12.541" height="26" fill="#8ae2cb" />
+<rect x="246.541" y="182" width="17.505" height="26" fill="#9bc7fb" />
+<rect x="264.046" y="182" width="1.954" height="26" fill="#fcd47c" />
+<text x="250" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q8s</text>
+</g>
+<g><title>Q7s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="268.000" y="182" width="32.000" height="26" fill="#8ae2cb" />
+<text x="284" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q7s</text>
+</g>
+<g><title>Q6s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="302.000" y="182" width="32.000" height="26" fill="#8ae2cb" />
+<text x="318" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q6s</text>
+</g>
+<g><title>Q5s · fold &lt;0.01% · limp &lt;0.01% · raise to 2 100.00% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="336.000" y="182" width="0.001" height="26" fill="#8ae2cb" />
+<rect x="336.001" y="182" width="31.999" height="26" fill="#9bc7fb" />
+<text x="352" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q5s</text>
+</g>
+<g><title>Q4s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="370.000" y="182" width="32.000" height="26" fill="#8ae2cb" />
+<text x="386" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q4s</text>
+</g>
+<g><title>Q3s · fold &lt;0.01% · limp 80.78% · raise to 2 19.22% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="404.000" y="182" width="25.850" height="26" fill="#8ae2cb" />
+<rect x="429.850" y="182" width="6.150" height="26" fill="#9bc7fb" />
+<text x="420" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q3s</text>
+</g>
+<g><title>Q2s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="438.000" y="182" width="32.000" height="26" fill="#8ae2cb" />
+<text x="454" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q2s</text>
+</g>
+<g><title>AJo · fold &lt;0.01% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="30.000" y="210" width="32.000" height="26" fill="#fcd47c" />
+<text x="46" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">AJo</text>
+</g>
+<g><title>KJo · fold &lt;0.01% · limp 17.12% · raise to 2 15.09% · raise to 3 67.79% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="64.000" y="210" width="5.477" height="26" fill="#8ae2cb" />
+<rect x="69.477" y="210" width="4.830" height="26" fill="#9bc7fb" />
+<rect x="74.307" y="210" width="21.693" height="26" fill="#fcd47c" />
+<text x="80" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">KJo</text>
+</g>
+<g><title>QJo · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="98.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="114" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">QJo</text>
+</g>
+<g><title>JJ · fold &lt;0.01% · limp 11.91% · raise to 2 56.64% · raise to 3 31.45% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="132.000" y="210" width="3.812" height="26" fill="#8ae2cb" />
+<rect x="135.812" y="210" width="18.124" height="26" fill="#9bc7fb" />
+<rect x="153.936" y="210" width="10.064" height="26" fill="#fcd47c" />
+<text x="148" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">JJ</text>
+</g>
+<g><title>JTs · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="166.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="182" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">JTs</text>
+</g>
+<g><title>J9s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="200.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="216" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J9s</text>
+</g>
+<g><title>J8s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="234.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="250" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J8s</text>
+</g>
+<g><title>J7s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="268.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="284" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J7s</text>
+</g>
+<g><title>J6s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="302.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="318" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J6s</text>
+</g>
+<g><title>J5s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="336.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="352" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J5s</text>
+</g>
+<g><title>J4s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="370.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="386" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J4s</text>
+</g>
+<g><title>J3s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="404.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="420" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J3s</text>
+</g>
+<g><title>J2s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="438.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="454" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J2s</text>
+</g>
+<g><title>ATo · fold &lt;0.01% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="30.000" y="238" width="32.000" height="26" fill="#fcd47c" />
+<text x="46" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">ATo</text>
+</g>
+<g><title>KTo · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="64.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="80" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">KTo</text>
+</g>
+<g><title>QTo · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="98.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="114" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">QTo</text>
+</g>
+<g><title>JTo · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="132.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="148" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">JTo</text>
+</g>
+<g><title>TT · fold &lt;0.01% · limp 87.73% · raise to 2 10.35% · raise to 3 1.92% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="166.000" y="238" width="28.074" height="26" fill="#8ae2cb" />
+<rect x="194.074" y="238" width="3.313" height="26" fill="#9bc7fb" />
+<rect x="197.387" y="238" width="0.613" height="26" fill="#fcd47c" />
+<text x="182" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">TT</text>
+</g>
+<g><title>T9s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="200.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="216" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T9s</text>
+</g>
+<g><title>T8s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="234.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="250" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T8s</text>
+</g>
+<g><title>T7s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="268.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="284" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T7s</text>
+</g>
+<g><title>T6s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="302.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="318" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T6s</text>
+</g>
+<g><title>T5s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="336.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="352" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T5s</text>
+</g>
+<g><title>T4s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="370.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="386" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T4s</text>
+</g>
+<g><title>T3s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="404.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="420" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T3s</text>
+</g>
+<g><title>T2s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="438.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="454" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T2s</text>
+</g>
+<g><title>A9o · fold &lt;0.01% · limp 22.46% · raise to 2 31.38% · raise to 3 46.16% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="30.000" y="266" width="7.186" height="26" fill="#8ae2cb" />
+<rect x="37.186" y="266" width="10.043" height="26" fill="#9bc7fb" />
+<rect x="47.229" y="266" width="14.771" height="26" fill="#fcd47c" />
+<text x="46" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A9o</text>
+</g>
+<g><title>K9o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="64.000" y="266" width="32.000" height="26" fill="#fcd47c" />
+<text x="80" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K9o</text>
+</g>
+<g><title>Q9o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 72.06% · raise to 3 27.94% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="98.000" y="266" width="23.059" height="26" fill="#9bc7fb" />
+<rect x="121.059" y="266" width="8.941" height="26" fill="#fcd47c" />
+<text x="114" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q9o</text>
+</g>
+<g><title>J9o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 100.00% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="132.000" y="266" width="31.999" height="26" fill="#9bc7fb" />
+<rect x="163.999" y="266" width="0.001" height="26" fill="#fcd47c" />
+<text x="148" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J9o</text>
+</g>
+<g><title>T9o · fold &lt;0.01% · limp 67.26% · raise to 2 32.74% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="166.000" y="266" width="21.524" height="26" fill="#8ae2cb" />
+<rect x="187.524" y="266" width="10.476" height="26" fill="#9bc7fb" />
+<text x="182" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T9o</text>
+</g>
+<g><title>99 · fold &lt;0.01% · limp 0.02% · raise to 2 &lt;0.01% · raise to 3 99.98% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="200.000" y="266" width="0.006" height="26" fill="#8ae2cb" />
+<rect x="200.006" y="266" width="31.994" height="26" fill="#fcd47c" />
+<text x="216" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">99</text>
+</g>
+<g><title>98s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="234.000" y="266" width="32.000" height="26" fill="#8ae2cb" />
+<text x="250" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">98s</text>
+</g>
+<g><title>97s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="268.000" y="266" width="32.000" height="26" fill="#8ae2cb" />
+<text x="284" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">97s</text>
+</g>
+<g><title>96s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="302.000" y="266" width="32.000" height="26" fill="#8ae2cb" />
+<text x="318" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">96s</text>
+</g>
+<g><title>95s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="336.000" y="266" width="32.000" height="26" fill="#8ae2cb" />
+<text x="352" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">95s</text>
+</g>
+<g><title>94s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="370.000" y="266" width="32.000" height="26" fill="#8ae2cb" />
+<text x="386" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">94s</text>
+</g>
+<g><title>93s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="404.000" y="266" width="32.000" height="26" fill="#8ae2cb" />
+<text x="420" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">93s</text>
+</g>
+<g><title>92s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="438.000" y="266" width="32.000" height="26" fill="#8ae2cb" />
+<text x="454" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">92s</text>
+</g>
+<g><title>A8o · fold &lt;0.01% · limp 57.38% · raise to 2 31.56% · raise to 3 11.06% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="30.000" y="294" width="18.363" height="26" fill="#8ae2cb" />
+<rect x="48.363" y="294" width="10.099" height="26" fill="#9bc7fb" />
+<rect x="58.462" y="294" width="3.538" height="26" fill="#fcd47c" />
+<text x="46" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A8o</text>
+</g>
+<g><title>K8o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="64.000" y="294" width="32.000" height="26" fill="#fcd47c" />
+<text x="80" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K8o</text>
+</g>
+<g><title>Q8o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 92.93% · raise to 3 7.07% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="98.000" y="294" width="29.737" height="26" fill="#9bc7fb" />
+<rect x="127.737" y="294" width="2.263" height="26" fill="#fcd47c" />
+<text x="114" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q8o</text>
+</g>
+<g><title>J8o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 95.31% · raise to 3 4.69% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="132.000" y="294" width="30.501" height="26" fill="#9bc7fb" />
+<rect x="162.501" y="294" width="1.499" height="26" fill="#fcd47c" />
+<text x="148" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J8o</text>
+</g>
+<g><title>T8o · fold &lt;0.01% · limp 9.89% · raise to 2 7.41% · raise to 3 82.70% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="166.000" y="294" width="3.164" height="26" fill="#8ae2cb" />
+<rect x="169.164" y="294" width="2.371" height="26" fill="#9bc7fb" />
+<rect x="171.535" y="294" width="26.465" height="26" fill="#fcd47c" />
+<text x="182" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T8o</text>
+</g>
+<g><title>98o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="200.000" y="294" width="32.000" height="26" fill="#8ae2cb" />
+<text x="216" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">98o</text>
+</g>
+<g><title>88 · fold &lt;0.01% · limp 2.11% · raise to 2 &lt;0.01% · raise to 3 97.89% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="234.000" y="294" width="0.675" height="26" fill="#8ae2cb" />
+<rect x="234.675" y="294" width="31.325" height="26" fill="#fcd47c" />
+<text x="250" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">88</text>
+</g>
+<g><title>87s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="268.000" y="294" width="32.000" height="26" fill="#8ae2cb" />
+<text x="284" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">87s</text>
+</g>
+<g><title>86s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="302.000" y="294" width="32.000" height="26" fill="#8ae2cb" />
+<text x="318" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">86s</text>
+</g>
+<g><title>85s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="336.000" y="294" width="32.000" height="26" fill="#8ae2cb" />
+<text x="352" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">85s</text>
+</g>
+<g><title>84s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="370.000" y="294" width="32.000" height="26" fill="#8ae2cb" />
+<text x="386" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">84s</text>
+</g>
+<g><title>83s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="404.000" y="294" width="32.000" height="26" fill="#8ae2cb" />
+<text x="420" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">83s</text>
+</g>
+<g><title>82s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="438.000" y="294" width="32.000" height="26" fill="#8ae2cb" />
+<text x="454" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">82s</text>
+</g>
+<g><title>A7o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="30.000" y="322" width="32.000" height="26" fill="#8ae2cb" />
+<text x="46" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A7o</text>
+</g>
+<g><title>K7o · fold &lt;0.01% · limp 0.90% · raise to 2 32.25% · raise to 3 66.86% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="64.000" y="322" width="0.287" height="26" fill="#8ae2cb" />
+<rect x="64.287" y="322" width="10.319" height="26" fill="#9bc7fb" />
+<rect x="74.606" y="322" width="21.394" height="26" fill="#fcd47c" />
+<text x="80" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K7o</text>
+</g>
+<g><title>Q7o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 100.00% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="98.000" y="322" width="32.000" height="26" fill="#9bc7fb" />
+<text x="114" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q7o</text>
+</g>
+<g><title>J7o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 100.00% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="132.000" y="322" width="32.000" height="26" fill="#9bc7fb" />
+<text x="148" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J7o</text>
+</g>
+<g><title>T7o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 99.99% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="166.000" y="322" width="0.002" height="26" fill="#8ae2cb" />
+<rect x="166.002" y="322" width="31.998" height="26" fill="#9bc7fb" />
+<text x="182" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T7o</text>
+</g>
+<g><title>97o · fold &lt;0.01% · limp 0.14% · raise to 2 &lt;0.01% · raise to 3 99.86% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="200.000" y="322" width="0.043" height="26" fill="#8ae2cb" />
+<rect x="200.043" y="322" width="31.957" height="26" fill="#fcd47c" />
+<text x="216" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">97o</text>
+</g>
+<g><title>87o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="234.000" y="322" width="32.000" height="26" fill="#8ae2cb" />
+<text x="250" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">87o</text>
+</g>
+<g><title>77 · fold &lt;0.01% · limp &lt;0.01% · raise to 2 87.14% · raise to 3 12.86% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="268.000" y="322" width="27.884" height="26" fill="#9bc7fb" />
+<rect x="295.884" y="322" width="4.116" height="26" fill="#fcd47c" />
+<text x="284" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">77</text>
+</g>
+<g><title>76s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="302.000" y="322" width="32.000" height="26" fill="#8ae2cb" />
+<text x="318" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">76s</text>
+</g>
+<g><title>75s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="336.000" y="322" width="32.000" height="26" fill="#8ae2cb" />
+<text x="352" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">75s</text>
+</g>
+<g><title>74s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="370.000" y="322" width="32.000" height="26" fill="#8ae2cb" />
+<text x="386" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">74s</text>
+</g>
+<g><title>73s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="404.000" y="322" width="32.000" height="26" fill="#8ae2cb" />
+<text x="420" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">73s</text>
+</g>
+<g><title>72s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="438.000" y="322" width="32.000" height="26" fill="#8ae2cb" />
+<text x="454" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">72s</text>
+</g>
+<g><title>A6o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="30.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="46" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A6o</text>
+</g>
+<g><title>K6o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 0.17% · raise to 3 99.83% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="64.000" y="350" width="0.054" height="26" fill="#9bc7fb" />
+<rect x="64.054" y="350" width="31.946" height="26" fill="#fcd47c" />
+<text x="80" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K6o</text>
+</g>
+<g><title>Q6o · fold &lt;0.01% · limp 3.15% · raise to 2 96.85% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="98.000" y="350" width="1.009" height="26" fill="#8ae2cb" />
+<rect x="99.009" y="350" width="30.991" height="26" fill="#9bc7fb" />
+<text x="114" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q6o</text>
+</g>
+<g><title>J6o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 100.00% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="132.000" y="350" width="32.000" height="26" fill="#9bc7fb" />
+<text x="148" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J6o</text>
+</g>
+<g><title>T6o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="166.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="182" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T6o</text>
+</g>
+<g><title>96o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="200.000" y="350" width="32.000" height="26" fill="#fcd47c" />
+<text x="216" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">96o</text>
+</g>
+<g><title>86o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="234.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="250" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">86o</text>
+</g>
+<g><title>76o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="268.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="284" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">76o</text>
+</g>
+<g><title>66 · fold &lt;0.01% · limp &lt;0.01% · raise to 2 2.33% · raise to 3 97.67% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="302.000" y="350" width="0.746" height="26" fill="#9bc7fb" />
+<rect x="302.746" y="350" width="31.254" height="26" fill="#fcd47c" />
+<text x="318" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">66</text>
+</g>
+<g><title>65s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="336.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="352" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">65s</text>
+</g>
+<g><title>64s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="370.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="386" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">64s</text>
+</g>
+<g><title>63s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="404.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="420" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">63s</text>
+</g>
+<g><title>62s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="438.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="454" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">62s</text>
+</g>
+<g><title>A5o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="30.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="46" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A5o</text>
+</g>
+<g><title>K5o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 95.15% · raise to 3 4.85% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="64.000" y="378" width="30.447" height="26" fill="#9bc7fb" />
+<rect x="94.448" y="378" width="1.552" height="26" fill="#fcd47c" />
+<text x="80" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K5o</text>
+</g>
+<g><title>Q5o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 100.00% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="98.000" y="378" width="32.000" height="26" fill="#9bc7fb" />
+<text x="114" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q5o</text>
+</g>
+<g><title>J5o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="132.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="148" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J5o</text>
+</g>
+<g><title>T5o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="166.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="182" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T5o</text>
+</g>
+<g><title>95o · fold &lt;0.01% · limp 41.22% · raise to 2 &lt;0.01% · raise to 3 58.78% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="200.000" y="378" width="13.190" height="26" fill="#8ae2cb" />
+<rect x="213.190" y="378" width="18.810" height="26" fill="#fcd47c" />
+<text x="216" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">95o</text>
+</g>
+<g><title>85o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="234.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="250" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">85o</text>
+</g>
+<g><title>75o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="268.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="284" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">75o</text>
+</g>
+<g><title>65o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="302.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="318" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">65o</text>
+</g>
+<g><title>55 · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="336.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="352" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">55</text>
+</g>
+<g><title>54s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="370.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="386" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">54s</text>
+</g>
+<g><title>53s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="404.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="420" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">53s</text>
+</g>
+<g><title>52s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="438.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="454" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">52s</text>
+</g>
+<g><title>A4o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="30.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="46" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A4o</text>
+</g>
+<g><title>K4o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 38.51% · raise to 3 61.49% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="64.000" y="406" width="12.325" height="26" fill="#9bc7fb" />
+<rect x="76.325" y="406" width="19.675" height="26" fill="#fcd47c" />
+<text x="80" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K4o</text>
+</g>
+<g><title>Q4o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 100.00% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="98.000" y="406" width="32.000" height="26" fill="#9bc7fb" />
+<text x="114" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q4o</text>
+</g>
+<g><title>J4o · fold &lt;0.01% · limp 33.67% · raise to 2 55.68% · raise to 3 10.64% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="132.000" y="406" width="10.776" height="26" fill="#8ae2cb" />
+<rect x="142.776" y="406" width="17.819" height="26" fill="#9bc7fb" />
+<rect x="160.594" y="406" width="3.406" height="26" fill="#fcd47c" />
+<text x="148" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J4o</text>
+</g>
+<g><title>T4o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="166.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="182" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T4o</text>
+</g>
+<g><title>94o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="200.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="216" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">94o</text>
+</g>
+<g><title>84o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="234.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="250" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">84o</text>
+</g>
+<g><title>74o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="268.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="284" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">74o</text>
+</g>
+<g><title>64o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="302.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="318" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">64o</text>
+</g>
+<g><title>54o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="336.000" y="406" width="32.000" height="26" fill="#fcd47c" />
+<text x="352" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">54o</text>
+</g>
+<g><title>44 · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="370.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="386" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">44</text>
+</g>
+<g><title>43s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="404.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="420" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">43s</text>
+</g>
+<g><title>42s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="438.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="454" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">42s</text>
+</g>
+<g><title>A3o · fold &lt;0.01% · limp 16.81% · raise to 2 &lt;0.01% · raise to 3 83.19% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="30.000" y="434" width="5.378" height="26" fill="#8ae2cb" />
+<rect x="35.378" y="434" width="26.622" height="26" fill="#fcd47c" />
+<text x="46" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A3o</text>
+</g>
+<g><title>K3o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="64.000" y="434" width="0.001" height="26" fill="#9bc7fb" />
+<rect x="64.001" y="434" width="31.999" height="26" fill="#fcd47c" />
+<text x="80" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K3o</text>
+</g>
+<g><title>Q3o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 76.85% · raise to 3 23.15% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="98.000" y="434" width="24.593" height="26" fill="#9bc7fb" />
+<rect x="122.593" y="434" width="7.407" height="26" fill="#fcd47c" />
+<text x="114" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q3o</text>
+</g>
+<g><title>J3o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="132.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="148" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J3o</text>
+</g>
+<g><title>T3o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="166.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="182" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T3o</text>
+</g>
+<g><title>93o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="200.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="216" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">93o</text>
+</g>
+<g><title>83o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="234.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="250" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">83o</text>
+</g>
+<g><title>73o · fold &lt;0.01% · limp 99.99% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="268.000" y="434" width="0.002" height="26" fill="#83939e" />
+<rect x="268.002" y="434" width="31.998" height="26" fill="#8ae2cb" />
+<text x="284" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">73o</text>
+</g>
+<g><title>63o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="302.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="318" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">63o</text>
+</g>
+<g><title>53o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="336.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="352" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">53o</text>
+</g>
+<g><title>43o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="370.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="386" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">43o</text>
+</g>
+<g><title>33 · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="404.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="420" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">33</text>
+</g>
+<g><title>32s · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="438.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="454" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">32s</text>
+</g>
+<g><title>A2o · fold &lt;0.01% · limp 4.66% · raise to 2 &lt;0.01% · raise to 3 95.34% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="30.000" y="462" width="1.491" height="26" fill="#8ae2cb" />
+<rect x="31.491" y="462" width="30.509" height="26" fill="#fcd47c" />
+<text x="46" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A2o</text>
+</g>
+<g><title>K2o · fold &lt;0.01% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="64.000" y="462" width="32.000" height="26" fill="#fcd47c" />
+<text x="80" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K2o</text>
+</g>
+<g><title>Q2o · fold &lt;0.01% · limp 25.83% · raise to 2 49.05% · raise to 3 25.13% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="98.000" y="462" width="8.265" height="26" fill="#8ae2cb" />
+<rect x="106.265" y="462" width="15.695" height="26" fill="#9bc7fb" />
+<rect x="121.960" y="462" width="8.040" height="26" fill="#fcd47c" />
+<text x="114" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q2o</text>
+</g>
+<g><title>J2o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="132.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="148" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J2o</text>
+</g>
+<g><title>T2o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="166.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="182" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T2o</text>
+</g>
+<g><title>92o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="200.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="216" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">92o</text>
+</g>
+<g><title>82o · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="234.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="250" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">82o</text>
+</g>
+<g><title>72o · fold 100.00% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="268.000" y="462" width="32.000" height="26" fill="#83939e" />
+<text x="284" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">72o</text>
+</g>
+<g><title>62o · fold 100.00% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="302.000" y="462" width="32.000" height="26" fill="#83939e" />
+<text x="318" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">62o</text>
+</g>
+<g><title>52o · fold 100.00% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="336.000" y="462" width="32.000" height="26" fill="#83939e" />
+<text x="352" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">52o</text>
+</g>
+<g><title>42o · fold 100.00% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="370.000" y="462" width="32.000" height="26" fill="#83939e" />
+<text x="386" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">42o</text>
+</g>
+<g><title>32o · fold 100.00% · limp &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="404.000" y="462" width="32.000" height="26" fill="#83939e" />
+<text x="420" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">32o</text>
+</g>
+<g><title>22 · fold &lt;0.01% · limp 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="438.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="454" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">22</text>
+</g>
+<text x="490" y="109" fill="#f3f3e8" font-size="19" font-weight="700">Big blind facing a limp</text>
+<g><title>AA · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 27.73% · raise to 4 33.15% · raise to 5 39.12% · all in &lt;0.01%</title>
+<rect x="490.000" y="126" width="8.873" height="26" fill="#fcd47c" />
+<rect x="498.873" y="126" width="10.607" height="26" fill="#ffa77f" />
+<rect x="509.480" y="126" width="12.520" height="26" fill="#fa8686" />
+<text x="506" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">AA</text>
+</g>
+<g><title>AKs · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 99.98% · raise to 4 0.02% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="524.000" y="126" width="31.993" height="26" fill="#fcd47c" />
+<rect x="555.993" y="126" width="0.007" height="26" fill="#ffa77f" />
+<text x="540" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">AKs</text>
+</g>
+<g><title>AQs · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 100.00% · all in &lt;0.01%</title>
+<rect x="558.000" y="126" width="32.000" height="26" fill="#fa8686" />
+<text x="574" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">AQs</text>
+</g>
+<g><title>AJs · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 100.00% · all in &lt;0.01%</title>
+<rect x="592.000" y="126" width="32.000" height="26" fill="#fa8686" />
+<text x="608" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">AJs</text>
+</g>
+<g><title>ATs · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 100.00% · all in &lt;0.01%</title>
+<rect x="626.000" y="126" width="32.000" height="26" fill="#fa8686" />
+<text x="642" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">ATs</text>
+</g>
+<g><title>A9s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 65.94% · raise to 4 34.06% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="660.000" y="126" width="21.101" height="26" fill="#fcd47c" />
+<rect x="681.101" y="126" width="10.899" height="26" fill="#ffa77f" />
+<text x="676" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A9s</text>
+</g>
+<g><title>A8s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 99.99% · all in &lt;0.01%</title>
+<rect x="694.000" y="126" width="0.003" height="26" fill="#ffa77f" />
+<rect x="694.003" y="126" width="31.997" height="26" fill="#fa8686" />
+<text x="710" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A8s</text>
+</g>
+<g><title>A7s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 80.18% · raise to 5 19.82% · all in &lt;0.01%</title>
+<rect x="728.000" y="126" width="25.657" height="26" fill="#ffa77f" />
+<rect x="753.657" y="126" width="6.343" height="26" fill="#fa8686" />
+<text x="744" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A7s</text>
+</g>
+<g><title>A6s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 37.52% · raise to 5 62.48% · all in &lt;0.01%</title>
+<rect x="762.000" y="126" width="12.006" height="26" fill="#ffa77f" />
+<rect x="774.006" y="126" width="19.994" height="26" fill="#fa8686" />
+<text x="778" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A6s</text>
+</g>
+<g><title>A5s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 91.03% · raise to 5 8.97% · all in &lt;0.01%</title>
+<rect x="796.000" y="126" width="0.001" height="26" fill="#fcd47c" />
+<rect x="796.001" y="126" width="29.130" height="26" fill="#ffa77f" />
+<rect x="825.131" y="126" width="2.869" height="26" fill="#fa8686" />
+<text x="812" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A5s</text>
+</g>
+<g><title>A4s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 100.00% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="830.000" y="126" width="32.000" height="26" fill="#ffa77f" />
+<text x="846" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A4s</text>
+</g>
+<g><title>A3s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 8.82% · raise to 4 26.41% · raise to 5 64.77% · all in &lt;0.01%</title>
+<rect x="864.000" y="126" width="2.823" height="26" fill="#fcd47c" />
+<rect x="866.823" y="126" width="8.450" height="26" fill="#ffa77f" />
+<rect x="875.273" y="126" width="20.727" height="26" fill="#fa8686" />
+<text x="880" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A3s</text>
+</g>
+<g><title>A2s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 99.85% · raise to 4 &lt;0.01% · raise to 5 0.15% · all in &lt;0.01%</title>
+<rect x="898.000" y="126" width="31.951" height="26" fill="#fcd47c" />
+<rect x="929.951" y="126" width="0.002" height="26" fill="#ffa77f" />
+<rect x="929.953" y="126" width="0.047" height="26" fill="#fa8686" />
+<text x="914" y="143.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A2s</text>
+</g>
+<g><title>AKo · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 22.41% · raise to 4 50.94% · raise to 5 26.65% · all in &lt;0.01%</title>
+<rect x="490.000" y="154" width="7.170" height="26" fill="#fcd47c" />
+<rect x="497.170" y="154" width="16.302" height="26" fill="#ffa77f" />
+<rect x="513.472" y="154" width="8.528" height="26" fill="#fa8686" />
+<text x="506" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">AKo</text>
+</g>
+<g><title>KK · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 84.48% · raise to 4 15.52% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="524.000" y="154" width="27.033" height="26" fill="#fcd47c" />
+<rect x="551.033" y="154" width="4.967" height="26" fill="#ffa77f" />
+<text x="540" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">KK</text>
+</g>
+<g><title>KQs · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 100.00% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="558.000" y="154" width="32.000" height="26" fill="#ffa77f" />
+<text x="574" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">KQs</text>
+</g>
+<g><title>KJs · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 100.00% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="592.000" y="154" width="32.000" height="26" fill="#ffa77f" />
+<text x="608" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">KJs</text>
+</g>
+<g><title>KTs · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 81.45% · raise to 4 18.55% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="626.000" y="154" width="26.065" height="26" fill="#fcd47c" />
+<rect x="652.065" y="154" width="5.935" height="26" fill="#ffa77f" />
+<text x="642" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">KTs</text>
+</g>
+<g><title>K9s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="660.000" y="154" width="32.000" height="26" fill="#fcd47c" />
+<text x="676" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K9s</text>
+</g>
+<g><title>K8s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="694.000" y="154" width="32.000" height="26" fill="#fcd47c" />
+<text x="710" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K8s</text>
+</g>
+<g><title>K7s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="728.000" y="154" width="32.000" height="26" fill="#fcd47c" />
+<text x="744" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K7s</text>
+</g>
+<g><title>K6s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="762.000" y="154" width="32.000" height="26" fill="#fcd47c" />
+<text x="778" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K6s</text>
+</g>
+<g><title>K5s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="796.000" y="154" width="32.000" height="26" fill="#fcd47c" />
+<text x="812" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K5s</text>
+</g>
+<g><title>K4s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 98.07% · raise to 4 1.93% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="830.000" y="154" width="31.382" height="26" fill="#fcd47c" />
+<rect x="861.382" y="154" width="0.618" height="26" fill="#ffa77f" />
+<text x="846" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K4s</text>
+</g>
+<g><title>K3s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="864.000" y="154" width="32.000" height="26" fill="#fcd47c" />
+<text x="880" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K3s</text>
+</g>
+<g><title>K2s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="898.000" y="154" width="32.000" height="26" fill="#fcd47c" />
+<text x="914" y="171.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K2s</text>
+</g>
+<g><title>AQo · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 51.05% · raise to 4 20.59% · raise to 5 28.36% · all in &lt;0.01%</title>
+<rect x="490.000" y="182" width="16.336" height="26" fill="#fcd47c" />
+<rect x="506.336" y="182" width="6.588" height="26" fill="#ffa77f" />
+<rect x="512.924" y="182" width="9.076" height="26" fill="#fa8686" />
+<text x="506" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">AQo</text>
+</g>
+<g><title>KQo · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 4.30% · raise to 4 8.08% · raise to 5 87.62% · all in &lt;0.01%</title>
+<rect x="524.000" y="182" width="1.375" height="26" fill="#fcd47c" />
+<rect x="525.375" y="182" width="2.586" height="26" fill="#ffa77f" />
+<rect x="527.962" y="182" width="28.038" height="26" fill="#fa8686" />
+<text x="540" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">KQo</text>
+</g>
+<g><title>QQ · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 99.99% · raise to 4 0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="558.000" y="182" width="31.997" height="26" fill="#fcd47c" />
+<rect x="589.997" y="182" width="0.003" height="26" fill="#ffa77f" />
+<text x="574" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">QQ</text>
+</g>
+<g><title>QJs · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 65.57% · raise to 4 34.43% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="592.000" y="182" width="20.982" height="26" fill="#fcd47c" />
+<rect x="612.982" y="182" width="11.018" height="26" fill="#ffa77f" />
+<text x="608" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">QJs</text>
+</g>
+<g><title>QTs · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="626.000" y="182" width="32.000" height="26" fill="#fcd47c" />
+<text x="642" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">QTs</text>
+</g>
+<g><title>Q9s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="660.000" y="182" width="32.000" height="26" fill="#fcd47c" />
+<text x="676" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q9s</text>
+</g>
+<g><title>Q8s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="694.000" y="182" width="32.000" height="26" fill="#fcd47c" />
+<text x="710" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q8s</text>
+</g>
+<g><title>Q7s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="728.000" y="182" width="32.000" height="26" fill="#fcd47c" />
+<text x="744" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q7s</text>
+</g>
+<g><title>Q6s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="762.000" y="182" width="32.000" height="26" fill="#fcd47c" />
+<text x="778" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q6s</text>
+</g>
+<g><title>Q5s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="796.000" y="182" width="32.000" height="26" fill="#fcd47c" />
+<text x="812" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q5s</text>
+</g>
+<g><title>Q4s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="830.000" y="182" width="32.000" height="26" fill="#8ae2cb" />
+<text x="846" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q4s</text>
+</g>
+<g><title>Q3s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="864.000" y="182" width="32.000" height="26" fill="#8ae2cb" />
+<text x="880" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q3s</text>
+</g>
+<g><title>Q2s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="898.000" y="182" width="32.000" height="26" fill="#8ae2cb" />
+<text x="914" y="199.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q2s</text>
+</g>
+<g><title>AJo · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 38.82% · raise to 5 61.18% · all in &lt;0.01%</title>
+<rect x="490.000" y="210" width="12.424" height="26" fill="#ffa77f" />
+<rect x="502.424" y="210" width="19.576" height="26" fill="#fa8686" />
+<text x="506" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">AJo</text>
+</g>
+<g><title>KJo · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 61.31% · raise to 5 38.69% · all in &lt;0.01%</title>
+<rect x="524.000" y="210" width="19.620" height="26" fill="#ffa77f" />
+<rect x="543.620" y="210" width="12.380" height="26" fill="#fa8686" />
+<text x="540" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">KJo</text>
+</g>
+<g><title>QJo · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 79.80% · raise to 4 16.15% · raise to 5 4.05% · all in &lt;0.01%</title>
+<rect x="558.000" y="210" width="25.536" height="26" fill="#fcd47c" />
+<rect x="583.536" y="210" width="5.169" height="26" fill="#ffa77f" />
+<rect x="588.705" y="210" width="1.295" height="26" fill="#fa8686" />
+<text x="574" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">QJo</text>
+</g>
+<g><title>JJ · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 32.27% · raise to 4 44.72% · raise to 5 23.01% · all in &lt;0.01%</title>
+<rect x="592.000" y="210" width="10.327" height="26" fill="#fcd47c" />
+<rect x="602.327" y="210" width="14.310" height="26" fill="#ffa77f" />
+<rect x="616.638" y="210" width="7.362" height="26" fill="#fa8686" />
+<text x="608" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">JJ</text>
+</g>
+<g><title>JTs · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="626.000" y="210" width="32.000" height="26" fill="#fcd47c" />
+<text x="642" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">JTs</text>
+</g>
+<g><title>J9s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="660.000" y="210" width="32.000" height="26" fill="#fcd47c" />
+<text x="676" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J9s</text>
+</g>
+<g><title>J8s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="694.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="710" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J8s</text>
+</g>
+<g><title>J7s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="728.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="744" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J7s</text>
+</g>
+<g><title>J6s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="762.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="778" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J6s</text>
+</g>
+<g><title>J5s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="796.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="812" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J5s</text>
+</g>
+<g><title>J4s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="830.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="846" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J4s</text>
+</g>
+<g><title>J3s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="864.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="880" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J3s</text>
+</g>
+<g><title>J2s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="898.000" y="210" width="32.000" height="26" fill="#8ae2cb" />
+<text x="914" y="227.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J2s</text>
+</g>
+<g><title>ATo · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 54.38% · raise to 4 1.72% · raise to 5 43.90% · all in &lt;0.01%</title>
+<rect x="490.000" y="238" width="17.402" height="26" fill="#fcd47c" />
+<rect x="507.402" y="238" width="0.551" height="26" fill="#ffa77f" />
+<rect x="507.953" y="238" width="14.047" height="26" fill="#fa8686" />
+<text x="506" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">ATo</text>
+</g>
+<g><title>KTo · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 63.99% · raise to 4 36.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="524.000" y="238" width="20.476" height="26" fill="#fcd47c" />
+<rect x="544.476" y="238" width="11.524" height="26" fill="#ffa77f" />
+<text x="540" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">KTo</text>
+</g>
+<g><title>QTo · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="558.000" y="238" width="32.000" height="26" fill="#fcd47c" />
+<text x="574" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">QTo</text>
+</g>
+<g><title>JTo · check 56.16% · raise to 2 &lt;0.01% · raise to 3 43.84% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="592.000" y="238" width="17.971" height="26" fill="#8ae2cb" />
+<rect x="609.971" y="238" width="14.029" height="26" fill="#fcd47c" />
+<text x="608" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">JTo</text>
+</g>
+<g><title>TT · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 23.68% · raise to 4 5.73% · raise to 5 70.59% · all in &lt;0.01%</title>
+<rect x="626.000" y="238" width="7.578" height="26" fill="#fcd47c" />
+<rect x="633.578" y="238" width="1.832" height="26" fill="#ffa77f" />
+<rect x="635.410" y="238" width="22.590" height="26" fill="#fa8686" />
+<text x="642" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">TT</text>
+</g>
+<g><title>T9s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="660.000" y="238" width="32.000" height="26" fill="#fcd47c" />
+<text x="676" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T9s</text>
+</g>
+<g><title>T8s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="694.000" y="238" width="32.000" height="26" fill="#fcd47c" />
+<text x="710" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T8s</text>
+</g>
+<g><title>T7s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="728.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="744" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T7s</text>
+</g>
+<g><title>T6s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="762.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="778" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T6s</text>
+</g>
+<g><title>T5s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="796.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="812" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T5s</text>
+</g>
+<g><title>T4s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="830.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="846" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T4s</text>
+</g>
+<g><title>T3s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="864.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="880" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T3s</text>
+</g>
+<g><title>T2s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="898.000" y="238" width="32.000" height="26" fill="#8ae2cb" />
+<text x="914" y="255.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T2s</text>
+</g>
+<g><title>A9o · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 87.58% · raise to 4 12.42% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="490.000" y="266" width="28.025" height="26" fill="#fcd47c" />
+<rect x="518.025" y="266" width="3.975" height="26" fill="#ffa77f" />
+<text x="506" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A9o</text>
+</g>
+<g><title>K9o · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 45.58% · raise to 4 54.42% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="524.000" y="266" width="14.586" height="26" fill="#fcd47c" />
+<rect x="538.586" y="266" width="17.414" height="26" fill="#ffa77f" />
+<text x="540" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K9o</text>
+</g>
+<g><title>Q9o · check 64.28% · raise to 2 &lt;0.01% · raise to 3 35.72% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="558.000" y="266" width="20.569" height="26" fill="#8ae2cb" />
+<rect x="578.569" y="266" width="11.431" height="26" fill="#fcd47c" />
+<text x="574" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q9o</text>
+</g>
+<g><title>J9o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="592.000" y="266" width="32.000" height="26" fill="#8ae2cb" />
+<text x="608" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J9o</text>
+</g>
+<g><title>T9o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="626.000" y="266" width="32.000" height="26" fill="#8ae2cb" />
+<text x="642" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T9o</text>
+</g>
+<g><title>99 · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="660.000" y="266" width="32.000" height="26" fill="#fcd47c" />
+<text x="676" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">99</text>
+</g>
+<g><title>98s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="694.000" y="266" width="32.000" height="26" fill="#fcd47c" />
+<text x="710" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">98s</text>
+</g>
+<g><title>97s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="728.000" y="266" width="32.000" height="26" fill="#fcd47c" />
+<text x="744" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">97s</text>
+</g>
+<g><title>96s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="762.000" y="266" width="32.000" height="26" fill="#8ae2cb" />
+<text x="778" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">96s</text>
+</g>
+<g><title>95s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="796.000" y="266" width="32.000" height="26" fill="#8ae2cb" />
+<text x="812" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">95s</text>
+</g>
+<g><title>94s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="830.000" y="266" width="32.000" height="26" fill="#8ae2cb" />
+<text x="846" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">94s</text>
+</g>
+<g><title>93s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="864.000" y="266" width="32.000" height="26" fill="#8ae2cb" />
+<text x="880" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">93s</text>
+</g>
+<g><title>92s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="898.000" y="266" width="32.000" height="26" fill="#8ae2cb" />
+<text x="914" y="283.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">92s</text>
+</g>
+<g><title>A8o · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 8.55% · raise to 4 88.12% · raise to 5 3.33% · all in &lt;0.01%</title>
+<rect x="490.000" y="294" width="2.736" height="26" fill="#fcd47c" />
+<rect x="492.736" y="294" width="28.199" height="26" fill="#ffa77f" />
+<rect x="520.934" y="294" width="1.066" height="26" fill="#fa8686" />
+<text x="506" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A8o</text>
+</g>
+<g><title>K8o · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 96.06% · raise to 4 3.94% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="524.000" y="294" width="30.739" height="26" fill="#fcd47c" />
+<rect x="554.739" y="294" width="1.261" height="26" fill="#ffa77f" />
+<text x="540" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K8o</text>
+</g>
+<g><title>Q8o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="558.000" y="294" width="32.000" height="26" fill="#8ae2cb" />
+<text x="574" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q8o</text>
+</g>
+<g><title>J8o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="592.000" y="294" width="32.000" height="26" fill="#8ae2cb" />
+<text x="608" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J8o</text>
+</g>
+<g><title>T8o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="626.000" y="294" width="32.000" height="26" fill="#8ae2cb" />
+<text x="642" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T8o</text>
+</g>
+<g><title>98o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="660.000" y="294" width="32.000" height="26" fill="#8ae2cb" />
+<text x="676" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">98o</text>
+</g>
+<g><title>88 · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="694.000" y="294" width="32.000" height="26" fill="#fcd47c" />
+<text x="710" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">88</text>
+</g>
+<g><title>87s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="728.000" y="294" width="32.000" height="26" fill="#fcd47c" />
+<text x="744" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">87s</text>
+</g>
+<g><title>86s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="762.000" y="294" width="32.000" height="26" fill="#fcd47c" />
+<text x="778" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">86s</text>
+</g>
+<g><title>85s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="796.000" y="294" width="32.000" height="26" fill="#8ae2cb" />
+<text x="812" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">85s</text>
+</g>
+<g><title>84s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="830.000" y="294" width="32.000" height="26" fill="#8ae2cb" />
+<text x="846" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">84s</text>
+</g>
+<g><title>83s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="864.000" y="294" width="32.000" height="26" fill="#8ae2cb" />
+<text x="880" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">83s</text>
+</g>
+<g><title>82s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="898.000" y="294" width="32.000" height="26" fill="#8ae2cb" />
+<text x="914" y="311.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">82s</text>
+</g>
+<g><title>A7o · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 41.05% · raise to 5 58.95% · all in &lt;0.01%</title>
+<rect x="490.000" y="322" width="13.137" height="26" fill="#ffa77f" />
+<rect x="503.137" y="322" width="18.863" height="26" fill="#fa8686" />
+<text x="506" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A7o</text>
+</g>
+<g><title>K7o · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 85.33% · raise to 4 14.67% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="524.000" y="322" width="27.307" height="26" fill="#fcd47c" />
+<rect x="551.307" y="322" width="4.693" height="26" fill="#ffa77f" />
+<text x="540" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K7o</text>
+</g>
+<g><title>Q7o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="558.000" y="322" width="32.000" height="26" fill="#8ae2cb" />
+<text x="574" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q7o</text>
+</g>
+<g><title>J7o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="592.000" y="322" width="32.000" height="26" fill="#8ae2cb" />
+<text x="608" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J7o</text>
+</g>
+<g><title>T7o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="626.000" y="322" width="32.000" height="26" fill="#8ae2cb" />
+<text x="642" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T7o</text>
+</g>
+<g><title>97o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="660.000" y="322" width="32.000" height="26" fill="#8ae2cb" />
+<text x="676" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">97o</text>
+</g>
+<g><title>87o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="694.000" y="322" width="32.000" height="26" fill="#8ae2cb" />
+<text x="710" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">87o</text>
+</g>
+<g><title>77 · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 64.98% · raise to 4 29.20% · raise to 5 5.82% · all in &lt;0.01%</title>
+<rect x="728.000" y="322" width="20.794" height="26" fill="#fcd47c" />
+<rect x="748.794" y="322" width="9.344" height="26" fill="#ffa77f" />
+<rect x="758.138" y="322" width="1.862" height="26" fill="#fa8686" />
+<text x="744" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">77</text>
+</g>
+<g><title>76s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 63.82% · raise to 4 11.07% · raise to 5 25.11% · all in &lt;0.01%</title>
+<rect x="762.000" y="322" width="20.424" height="26" fill="#fcd47c" />
+<rect x="782.424" y="322" width="3.541" height="26" fill="#ffa77f" />
+<rect x="785.965" y="322" width="8.035" height="26" fill="#fa8686" />
+<text x="778" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">76s</text>
+</g>
+<g><title>75s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="796.000" y="322" width="32.000" height="26" fill="#fcd47c" />
+<text x="812" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">75s</text>
+</g>
+<g><title>74s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="830.000" y="322" width="32.000" height="26" fill="#8ae2cb" />
+<text x="846" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">74s</text>
+</g>
+<g><title>73s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="864.000" y="322" width="32.000" height="26" fill="#8ae2cb" />
+<text x="880" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">73s</text>
+</g>
+<g><title>72s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="898.000" y="322" width="32.000" height="26" fill="#8ae2cb" />
+<text x="914" y="339.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">72s</text>
+</g>
+<g><title>A6o · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 84.49% · raise to 5 15.51% · all in &lt;0.01%</title>
+<rect x="490.000" y="350" width="27.038" height="26" fill="#ffa77f" />
+<rect x="517.038" y="350" width="4.962" height="26" fill="#fa8686" />
+<text x="506" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A6o</text>
+</g>
+<g><title>K6o · check 29.80% · raise to 2 &lt;0.01% · raise to 3 62.22% · raise to 4 7.53% · raise to 5 0.45% · all in &lt;0.01%</title>
+<rect x="524.000" y="350" width="9.535" height="26" fill="#8ae2cb" />
+<rect x="533.535" y="350" width="19.910" height="26" fill="#fcd47c" />
+<rect x="553.445" y="350" width="2.410" height="26" fill="#ffa77f" />
+<rect x="555.855" y="350" width="0.145" height="26" fill="#fa8686" />
+<text x="540" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K6o</text>
+</g>
+<g><title>Q6o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="558.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="574" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q6o</text>
+</g>
+<g><title>J6o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="592.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="608" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J6o</text>
+</g>
+<g><title>T6o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="626.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="642" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T6o</text>
+</g>
+<g><title>96o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="660.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="676" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">96o</text>
+</g>
+<g><title>86o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="694.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="710" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">86o</text>
+</g>
+<g><title>76o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="728.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="744" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">76o</text>
+</g>
+<g><title>66 · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 9.78% · raise to 4 87.68% · raise to 5 2.54% · all in &lt;0.01%</title>
+<rect x="762.000" y="350" width="3.130" height="26" fill="#fcd47c" />
+<rect x="765.130" y="350" width="28.058" height="26" fill="#ffa77f" />
+<rect x="793.189" y="350" width="0.811" height="26" fill="#fa8686" />
+<text x="778" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">66</text>
+</g>
+<g><title>65s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 100.00% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="796.000" y="350" width="32.000" height="26" fill="#ffa77f" />
+<text x="812" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">65s</text>
+</g>
+<g><title>64s · check 0.02% · raise to 2 &lt;0.01% · raise to 3 99.85% · raise to 4 0.14% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="830.000" y="350" width="0.005" height="26" fill="#8ae2cb" />
+<rect x="830.005" y="350" width="31.951" height="26" fill="#fcd47c" />
+<rect x="861.956" y="350" width="0.044" height="26" fill="#ffa77f" />
+<text x="846" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">64s</text>
+</g>
+<g><title>63s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="864.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="880" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">63s</text>
+</g>
+<g><title>62s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="898.000" y="350" width="32.000" height="26" fill="#8ae2cb" />
+<text x="914" y="367.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">62s</text>
+</g>
+<g><title>A5o · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 1.17% · raise to 4 66.31% · raise to 5 32.52% · all in &lt;0.01%</title>
+<rect x="490.000" y="378" width="0.375" height="26" fill="#fcd47c" />
+<rect x="490.375" y="378" width="21.218" height="26" fill="#ffa77f" />
+<rect x="511.593" y="378" width="10.407" height="26" fill="#fa8686" />
+<text x="506" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A5o</text>
+</g>
+<g><title>K5o · check 65.22% · raise to 2 &lt;0.01% · raise to 3 33.77% · raise to 4 &lt;0.01% · raise to 5 1.01% · all in &lt;0.01%</title>
+<rect x="524.000" y="378" width="20.870" height="26" fill="#8ae2cb" />
+<rect x="544.870" y="378" width="10.806" height="26" fill="#fcd47c" />
+<rect x="555.676" y="378" width="0.324" height="26" fill="#fa8686" />
+<text x="540" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K5o</text>
+</g>
+<g><title>Q5o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="558.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="574" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q5o</text>
+</g>
+<g><title>J5o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="592.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="608" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J5o</text>
+</g>
+<g><title>T5o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="626.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="642" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T5o</text>
+</g>
+<g><title>95o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="660.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="676" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">95o</text>
+</g>
+<g><title>85o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="694.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="710" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">85o</text>
+</g>
+<g><title>75o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="728.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="744" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">75o</text>
+</g>
+<g><title>65o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="762.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="778" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">65o</text>
+</g>
+<g><title>55 · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 49.07% · raise to 4 50.93% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="796.000" y="378" width="15.701" height="26" fill="#fcd47c" />
+<rect x="811.701" y="378" width="16.299" height="26" fill="#ffa77f" />
+<text x="812" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">55</text>
+</g>
+<g><title>54s · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 100.00% · all in &lt;0.01%</title>
+<rect x="830.000" y="378" width="32.000" height="26" fill="#fa8686" />
+<text x="846" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">54s</text>
+</g>
+<g><title>53s · check 78.12% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 21.88% · all in &lt;0.01%</title>
+<rect x="864.000" y="378" width="24.998" height="26" fill="#8ae2cb" />
+<rect x="888.998" y="378" width="7.002" height="26" fill="#fa8686" />
+<text x="880" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">53s</text>
+</g>
+<g><title>52s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="898.000" y="378" width="32.000" height="26" fill="#8ae2cb" />
+<text x="914" y="395.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">52s</text>
+</g>
+<g><title>A4o · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 75.29% · raise to 4 8.59% · raise to 5 16.13% · all in &lt;0.01%</title>
+<rect x="490.000" y="406" width="24.091" height="26" fill="#fcd47c" />
+<rect x="514.091" y="406" width="2.748" height="26" fill="#ffa77f" />
+<rect x="516.839" y="406" width="5.161" height="26" fill="#fa8686" />
+<text x="506" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A4o</text>
+</g>
+<g><title>K4o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="524.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="540" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K4o</text>
+</g>
+<g><title>Q4o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="558.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="574" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q4o</text>
+</g>
+<g><title>J4o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="592.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="608" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J4o</text>
+</g>
+<g><title>T4o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="626.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="642" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T4o</text>
+</g>
+<g><title>94o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="660.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="676" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">94o</text>
+</g>
+<g><title>84o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="694.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="710" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">84o</text>
+</g>
+<g><title>74o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="728.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="744" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">74o</text>
+</g>
+<g><title>64o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="762.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="778" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">64o</text>
+</g>
+<g><title>54o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="796.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="812" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">54o</text>
+</g>
+<g><title>44 · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 99.99% · raise to 4 0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="830.000" y="406" width="31.995" height="26" fill="#fcd47c" />
+<rect x="861.995" y="406" width="0.005" height="26" fill="#ffa77f" />
+<text x="846" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">44</text>
+</g>
+<g><title>43s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="864.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="880" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">43s</text>
+</g>
+<g><title>42s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="898.000" y="406" width="32.000" height="26" fill="#8ae2cb" />
+<text x="914" y="423.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">42s</text>
+</g>
+<g><title>A3o · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 18.88% · raise to 4 &lt;0.01% · raise to 5 81.12% · all in &lt;0.01%</title>
+<rect x="490.000" y="434" width="6.043" height="26" fill="#fcd47c" />
+<rect x="496.043" y="434" width="25.957" height="26" fill="#fa8686" />
+<text x="506" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A3o</text>
+</g>
+<g><title>K3o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="524.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="540" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K3o</text>
+</g>
+<g><title>Q3o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="558.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="574" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q3o</text>
+</g>
+<g><title>J3o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="592.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="608" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J3o</text>
+</g>
+<g><title>T3o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="626.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="642" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T3o</text>
+</g>
+<g><title>93o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="660.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="676" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">93o</text>
+</g>
+<g><title>83o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="694.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="710" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">83o</text>
+</g>
+<g><title>73o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="728.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="744" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">73o</text>
+</g>
+<g><title>63o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="762.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="778" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">63o</text>
+</g>
+<g><title>53o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="796.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="812" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">53o</text>
+</g>
+<g><title>43o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="830.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="846" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">43o</text>
+</g>
+<g><title>33 · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="864.000" y="434" width="32.000" height="26" fill="#fcd47c" />
+<text x="880" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">33</text>
+</g>
+<g><title>32s · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="898.000" y="434" width="32.000" height="26" fill="#8ae2cb" />
+<text x="914" y="451.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">32s</text>
+</g>
+<g><title>A2o · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 100.00% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="490.000" y="462" width="32.000" height="26" fill="#fcd47c" />
+<text x="506" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">A2o</text>
+</g>
+<g><title>K2o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="524.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="540" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">K2o</text>
+</g>
+<g><title>Q2o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="558.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="574" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">Q2o</text>
+</g>
+<g><title>J2o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="592.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="608" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">J2o</text>
+</g>
+<g><title>T2o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="626.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="642" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">T2o</text>
+</g>
+<g><title>92o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="660.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="676" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">92o</text>
+</g>
+<g><title>82o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="694.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="710" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">82o</text>
+</g>
+<g><title>72o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="728.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="744" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">72o</text>
+</g>
+<g><title>62o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="762.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="778" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">62o</text>
+</g>
+<g><title>52o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="796.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="812" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">52o</text>
+</g>
+<g><title>42o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="830.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="846" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">42o</text>
+</g>
+<g><title>32o · check 100.00% · raise to 2 &lt;0.01% · raise to 3 &lt;0.01% · raise to 4 &lt;0.01% · raise to 5 &lt;0.01% · all in &lt;0.01%</title>
+<rect x="864.000" y="462" width="32.000" height="26" fill="#8ae2cb" />
+<text x="880" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">32o</text>
+</g>
+<g><title>22 · check &lt;0.01% · raise to 2 &lt;0.01% · raise to 3 24.64% · raise to 4 75.01% · raise to 5 0.35% · all in &lt;0.01%</title>
+<rect x="898.000" y="462" width="7.884" height="26" fill="#fcd47c" />
+<rect x="905.884" y="462" width="24.004" height="26" fill="#ffa77f" />
+<rect x="929.887" y="462" width="0.113" height="26" fill="#fa8686" />
+<text x="914" y="479.8" fill="#10252b" font-size="13.6" font-weight="700" text-anchor="middle">22</text>
+</g>
+<text x="30" y="514" fill="#b4cfce" font-size="15" >Suited above the diagonal  ·  Offsuit below  ·  Color width gives action frequency</text>
+<text x="930" y="514" fill="#b4cfce" font-size="15" text-anchor="end">12-flop fit</text>
+</g></svg>

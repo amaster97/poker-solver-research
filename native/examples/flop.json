@@ -1,0 +1,11 @@
+{
+  "board": "7s6s5s",
+  "pot_bb": 2,
+  "stack_bb": 9,
+  "bets": [0.5],
+  "raises": [],
+  "max_raises": 0,
+  "all_in": false,
+  "ip": [["AhKh", 0.25], ["AcKc", 1]],
+  "oop": [["QsQd", 1], ["AhJh", 0.4]]
+}
