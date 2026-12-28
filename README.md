@@ -1,6 +1,6 @@
 # A Rust postflop solver for heads-up no-limit hold’em
 
-Solve a flop, turn or river with discounted CFR (DCFR), or explore logit quantal response equilibrium (QRE) on the river. Supply your own ranges and bet sizes. Python checks the Rust solver’s output by enumerating private deals and best responses.
+Give the solver a board, two ranges and a set of bet sizes. It returns action frequencies and expected values for each hand. You can solve from the flop, turn or river with discounted CFR (DCFR) and compare it with logit quantal response equilibrium (QRE) on the river.
 
 [Game inputs and limits](native/README.md) · [River QRE example](studies/river.md) · [Noncommercial license](LICENSE)
 
@@ -14,7 +14,9 @@ The example is small enough to solve by hand. Each player has three equally like
 
 ## Measure the cost against best play
 
-How much does a player give up by following the cheaper solver’s advice? Solve the turn with a forced river check-down. Restore river betting and freeze **one player’s turn strategy** across their whole range. The opponent can adjust immediately. Both players can adapt on every river. Solve again, then repeat with the other seat fixed.
+Skipping river betting makes the tree smaller. How much does it cost to take that solver’s advice into a game where both players can bet the river?
+
+First solve the turn with a forced river check-down. Then restore river betting, lock **one player’s turn strategy** across their whole range and solve again. The opponent can adjust immediately. Both players can adapt on every river. Repeat with the other seat locked.
 
 Build and run the comparison from the repository root with Rust 1.85+ and Python 3.11+.
 
@@ -33,7 +35,7 @@ These [best-response bounds](native/README.md#four-games-two-questions) are roun
 
 ## Check the game values independently
 
-When both players can change their turn strategies, how much does the option to bet the river add to IP’s game value? The [Python proof](native/turn_proof.py) checks all nine deals and 44 rivers per deal using exact fractions and only the standard library.
+Free both players to adjust on the turn and the question changes. How much is the option to bet the river worth to IP? The [Python proof](native/turn_proof.py) checks all nine deals and 44 rivers per deal using exact fractions and only the standard library.
 
 IP can secure the full 10 BB pot with river betting. Against one IP strategy, even A♦J♣ loses 0.657 BB on average by putting in 5 BB on the turn. OOP does best by checking and folding. With a forced check-down, IP’s value falls to 28,885 / 3,267 BB, a difference of **1.159 BB**. [Work through the proof](studies/turn.md)
 
@@ -43,11 +45,13 @@ python native/turn_proof.py
 
 ## Try a full-range river
 
-On T♦ 9♦ 4♠ 2♣ J♥, give each seat all **1,081 legal hands** with equal starting weights. Half-pot and pot-sized bets, a 3× raise and all-in give 20 public decisions. After 200 discounted CFR iterations, switching one player’s river strategy to a best response gained **0.0117 BB** on average across the two seats in a 10 BB pot. Add `--json` to inspect the action frequencies for each hand. [River inputs](native/examples/wide.json)
+On T♦ 9♦ 4♠ 2♣ J♥, each seat gets all **1,081 legal hands** with equal starting weights. The [betting tree](native/examples/wide.json) has 20 decisions, with half-pot and pot-sized bets, a 3× raise and all-in.
 
 ```sh
 native/target/release/postflop native/examples/wide.json --dcfr 200
 ```
+
+After 200 iterations, how much could one player gain by switching to a best response? In our run the answer averaged **0.0117 BB** across the two seats in a 10 BB pot. Add `--json` to inspect individual hands.
 
 ## Explore the code
 
@@ -58,7 +62,9 @@ native/target/release/postflop native/examples/wide.json --dcfr 200
 
 ## Verify the results
 
-After building the Rust binary above, run the independent checks and tests in a Python virtual environment from the repository root.
+Rust deals the public cards first. The [Python check](native/check_streets.py) starts with each legal pair of private hands, then deals the remaining cards. It checks hand values and best responses, including the two locked strategies.
+
+After building the Rust binary, run the checks from the repository root in a Python virtual environment.
 
 ```sh
 python -m pip install ".[test]"

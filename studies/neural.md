@@ -32,11 +32,11 @@ python studies/scale.py --binary native/target/release/postflop
 
 **Fresh replay.** On the Rust build tested here the largest 4-to-8 BB shift was **2.5793% of the pot**, compared with **2.6300%** in the archive. Both 8-to-16 BB shifts were zero at the printed precision. Individual fresh values differed from their archived labels by up to **0.1038% of the pot**. We checked the cards, weights and bet menu. The earlier engine grouped hands by starting class. This one consumes them in the order of the CSV and rescales the weights per seat. We haven’t isolated the cause of the numerical difference.
 
-**Limit.** The inequality applies to two stored solver labels, for one hand. It gives no lower bound on average network error. Even the two [root value intervals](scale_games.csv) overlap. We cannot infer the exact equilibrium value of this hand from a small root gap. The new input distinguishes these games without guaranteeing accurate predictions.
+This bound concerns two stored targets for one hand. Average prediction error is still unknown. The two [game value intervals](scale_games.csv) overlap, and even a tight bound on the game value leaves room for individual hands to move.
 
 ## Would a learned river value beat checking down?
 
-**Open.** We can measure the precision of the reference solver. The network has yet to face that test.
+We have reference solutions for 40 turns. The proposed network still needs to be trained and evaluated.
 
 A turn solver would average river predictions over each private deal’s 44 legal rivers. We would test the resulting turn strategy by [fixing one seat at a time](../native/README.md) in a game that allows river bets. You can already [run this test with a forced river check-down](../README.md#measure-the-cost-against-best-play) as the shortcut. It measures what each player gives up by following the cheaper turn strategy.
 
@@ -48,10 +48,8 @@ We solved [40 preselected turns](reference.csv) with river betting, before looki
 | 2,000 | 40 | 0.003552 BB | 0.010345 BB |
 | 16,000 | 7 | 0.000059 BB | 0.000237 BB |
 
-The seven deeper solves cover **one flop** and only pots above 41.67 BB. The widths bound root values within these games. They say nothing about individual hand errors, other flops or strategy quality outside the tree.
+The seven deeper solves cover **one flop** and only pots above 41.67 BB. The intervals bound the value of each game at the start of the turn. Individual hands can have larger errors.
 
 **A hypothetical close call.** A prediction 0.070 BB from the widest 2,000-step reference might still exceed a 0.075 BB target. The [decision rule](replay.py) leaves it undecided. A more precise reference could settle it.
 
-Generation logs recorded 240 chunks of 500 raw examples. Access to those 120,000 records ended before we could verify the usable set or train this candidate. There are no trained weights, network accuracy estimates or speedups here. The table records reference precision only.
-
-From the repository root, `python studies/replay.py` recomputes the widths from the archived percentages. The rows preserve flop group membership and omit the private ranges. The three scale examples above were separate development fixtures.
+Run `python studies/replay.py` from the repository root to recompute these widths. The CSV identifies which turns share a flop and omits the underlying ranges. The three examples used to test the input design are separate from these 40 turns.

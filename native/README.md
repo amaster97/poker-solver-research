@@ -1,6 +1,6 @@
 # Solving a postflop subgame
 
-Run all commands from the repository root, using Rust 1.85 or later. The native solver works without Python.
+Build the solver with Rust 1.85 or later, then solve the same turn four ways. Run the commands from the repository root. You’ll only need Python for the independent checks.
 
 ```sh
 cargo build --release --locked --manifest-path native/Cargo.toml
@@ -12,11 +12,13 @@ native/target/release/postflop native/examples/turn.json --dcfr 1000 --lock-turn
 
 ## Four games, two questions
 
-First, solve the turn allowing river bets. Repeat with a forced river check-down. Both players can change how they play the turn. The difference in game values measures the effect of a **rule change**. For the supplied example you can [calculate both values exactly](../studies/turn.md).
+**What is the option to bet worth?** The first two runs let both players choose their turn strategies. One allows river bets, the other forces a check-down. Subtract the two game values to measure the effect of the rule change. For this example you can [calculate both values exactly](../studies/turn.md).
 
-Next restore river betting. Fix only IP’s turn probabilities to the check-down solution and solve everything else. Repeat for OOP. This measures the cost of **using the turn policy**, allowing both seats to adapt on every river. Each command regenerates its source policy at the same iteration count, including decisions rarely reached. The resulting loss is specific to this finite-iteration policy.
+**What does the shortcut cost a player?** The last two runs restore river betting. Each `--lock-turn` command first solves the check-down game for the requested number of iterations. It then fixes the selected player’s turn frequencies, even at rarely reached decisions. The opponent can adjust on the turn and both players can adjust on the river. The measured loss applies to that particular turn strategy.
 
-Let `P` be the initial pot, `V` the value to IP and `Bᵢ` each seat’s best reply to the other’s current policy. Values include chips won from the initial pot and subtract new contributions. The two on-policy values sum to `P`. Therefore
+### Reading the bounds
+
+Let `P` be the initial pot, `V` its game value to the in-position player (IP), and `B_IP` and `B_OOP` the values each player can earn by best responding to the other’s current strategy. We count winnings from the initial pot and subtract new contributions. Since the two players’ payoffs sum to `P`, their best responses give the following bounds.
 
 ```text
 P − B_OOP ≤ V ≤ B_IP
@@ -48,7 +50,9 @@ The tree rounds fractional amounts to whole chips, ties to even. It removes dupl
 | [Turn](examples/turn.json) | Up to 128 | Vector DCFR |
 | [River](examples/wide.json) | Up to 1,081 | Vector DCFR or logit QRE |
 
-The flop and turn paths retain pairwise showdown counts for every runout. The [tree builder](src/tree.rs) refuses over 300,000 nodes or four million hand-action entries. A large menu may hit these limits with only two hands. The [wide river](src/terminal.rs) uses sorted strengths and blocker subtraction. Both paths use the same [alternating DCFR walk](src/dcfr_vector.rs) with α = 1.5, β = 0 and γ = 2. The default run uses [agent logit QRE](src/qre_vector.rs) at 1% of the pot at each decision, including the bet faced.
+The [tree builder](src/tree.rs) caps a game at 300,000 nodes or four million hand-action entries. A large bet menu can hit these limits even with two hands. Try fewer sizes or a lower raise cap if the tree is too large.
+
+Flop and turn solves store showdown counts for each pair of hands and runout. The [river evaluator](src/terminal.rs) sorts hands by strength and subtracts blocked combinations. Both use the same [alternating DCFR updates](src/dcfr_vector.rs) with α = 1.5, β = 0 and γ = 2. On the river, omitting `--dcfr` selects [agent logit QRE](src/qre_vector.rs). Its default temperature is 1% of the pot at each decision, including any bet faced.
 
 ```sh
 native/target/release/postflop native/examples/flop.json --dcfr 2
@@ -56,14 +60,14 @@ native/target/release/postflop native/examples/wide.json --dcfr 200
 native/target/release/postflop native/examples/river.json --tau 0.01 --json > result.json
 ```
 
-Two flop iterations exercise the tree and leave a large best-response gap. Increase the count and read the gap before interpreting a policy. See [the river example](../studies/river.md) for logit payoffs, residuals and the independent Newton checks.
+The two-iteration flop example is a quick way to inspect the tree. It leaves a large best-response gap. Increase the iteration count and check the gap before drawing conclusions about play. See [the river example](../studies/river.md) for logit payoffs, residuals and the independent Newton checks.
 
-## Inspect a profile
+## Read the JSON output
 
 - `seats[p].hands` lists each holding’s normalized deal weight, profile value, best-response value and value if both players check every remaining street. This last number differs from re-solving a turn with river checks.
 - Each public decision lists the actor, actions, current pot, `locked` flag and strategy rows. `hand_indices` points into that seat’s root hand list. A later card can eliminate hands. QRE also returns log probabilities and conditional action values.
 - A Python information-set key is the sorted holding plus `key_suffix`. The root board is sorted, so `As7c2dKh` prints as `2d7cKhAs`. When a flop is the root, the turn and river reveals remain distinguishable. Histories use `/` between streets, `x` check, `f` fold, `c` call, `A` shove, `b` plus chips bet and `r` plus total chips contributed since the start of the hand.
-- `exploitability_bb` is the mean best-response gain, with any listed constraint in force. QRE’s `worst_residual` is a probability difference under a fresh logit response.
+- `exploitability_bb` averages how much each player could gain by switching to a best response, respecting any locks. QRE’s `worst_residual` measures the largest change in an action probability under a fresh logit response.
 
 ## Check the implementation
 
@@ -73,6 +77,6 @@ python -m native.check_streets
 python -m native.check
 ```
 
-Install the [Python dependencies](../README.md) for the two replays. Rust [enumerates public cards](src/runout.rs), excluding impossible private deals at the leaves. The [Python replay](check_streets.py) deals the private cards first and draws from each remaining deck. Both choose one [best action](src/value.rs) for a hand across all compatible hidden holdings. The replay compares legal menus, information sets, pot sizes, probabilities of private hands, per-hand values and best responses, including both constrained games. It checks the exported policies without reproducing each training update.
+Install the [Python dependencies](../README.md#verify-the-results) for the two replays. Rust [enumerates public cards](src/runout.rs) and excludes impossible private deals at the leaves. The [Python replay](check_streets.py) deals the private cards first and draws from each remaining deck. Both choose one [best action](src/value.rs) for a hand across all compatible hidden holdings. The replay compares legal actions, information sets, pot sizes, probabilities of private hands, per-hand values and best responses for the exported strategies, including both locked games.
 
 **A hand calculation.** In [this 2 BB pot](examples/weighted.json) the first player holds Q♥J♥ one time in five and Q♠J♠ otherwise, against T♣T♦. On A♥K♥2♥7♣ the flush wins every river and the other hand wins 8 of 44. Fix both players to check first, then fold for OOP and call for IP when facing a shove. With 1 BB behind, OOP’s best response can wait and shove winning rivers. It earns `3 × (1/5 + 4/5 × 8/44) = 57/55` BB. With river bets removed, OOP shoves only the flush on the turn and earns `3/5 + 4/5 × 2 × 8/44 = 49/55` BB. [The Rust test](src/tests.rs) checks both values. These are responses to a prescribed opponent.
