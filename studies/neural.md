@@ -1,8 +1,14 @@
 # Two different games had the same neural input
 
-A river value network would predict one value for each possible hand in each seat. Divide values by pot size, give the model a stack-to-pot ratio and you can reuse examples at different stakes. That was the plan. **A one-big-blind minimum bet breaks the symmetry.**
+Before training a river value network, we found two spots where **all 2,706 inputs matched**. For K♠4♠, the solver’s target values differed by **2.63% of the pot**. A 15% bet hit the one-big-blind minimum in only one of the two spots.
 
-On 2♠5♥8♦9♣K♦ we used the same two seeded ranges of 30 hands each. Each row has 24.5 pots behind. The smallest bet in the menu is 15% of the pot, subject to a 1 BB minimum.
+![On 2♠5♥8♦9♣K♦, a 15% menu bet becomes 25% of a 4 BB pot and stays at 15% in 8 and 16 BB pots. Across 60 archived targets, the largest normalized gap between 4 and 8 BB was 2.63% of the pot for K♠4♠. All 60 matched between 8 and 16 BB.](../assets/river_bet_scale.png)
+
+## Why starting stack depth matters
+
+In these unraked heads-up games, each player has contributed half the pot. At a fixed starting stack, the stack-to-pot ratio (SPR) tells us the pot size in big blinds. For example, at 100 BB and an SPR of 24.5, the pot is `100 / (24.5 + 0.5) = 4 BB`. At 200 BB the same SPR gives an 8 BB pot.
+
+We kept the board and both seeded ranges of 30 hands fixed and varied starting stacks from 100 to 200 to 400 BB. The proposed network would predict each hand’s value as a fraction of the pot. Adding `1 BB / pot` to its inputs lets it distinguish the three games. [Reproduce the comparison](scale.py)
 
 | Pot | Behind | Smallest legal menu bet | IP K♠4♠ value / pot |
 |---:|---:|---:|---:|
@@ -12,9 +18,9 @@ On 2♠5♥8♦9♣K♦ we used the same two seeded ranges of 30 hands each. Eac
 
 K♠4♠ had the largest absolute change among [60 positive-weight hand values](scale.csv). A value above one is possible because a player can win additional bets. The last two sets of normalized labels match at stored precision.
 
-### A lower bound before training
+## A lower bound before training
 
-The proposed inputs were the two normalized ranges (2 × 1,326), 52 board indicators, stack behind divided by pot plus stack, and the first player’s seat. **All 2,706 numbers match.** For any single prediction `y`, at least one of `|y − a|` and `|y − b|` must be at least `|a − b| / 2`. For the first two labels the floor is **1.315% of the pot**. We added `1 BB / pot` as feature 2,707.
+The original inputs were the two normalized ranges (2 × 1,326), 52 board indicators, stack behind divided by pot plus stack, and the first player’s seat. With identical inputs, a deterministic network must return the same prediction `y` for both labels `a` and `b`. At least one of `|y − a|` and `|y − b|` must be at least `|a − b| / 2`. For the first two K♠4♠ labels the floor is **1.315% of the pot**.
 
 ```sh
 python studies/scale.py
@@ -32,7 +38,7 @@ python studies/scale.py --binary native/target/release/postflop
 
 **Open.** We can measure the precision of the reference solver. The network has yet to face that test.
 
-A turn solver would average river predictions over each private deal’s 44 legal rivers. We would test the resulting turn strategy by [fixing one seat at a time](../native/README.md) in a game that allows river bets. This lets us measure the cost of the decisions even when the net’s average prediction error looks small.
+A turn solver would average river predictions over each private deal’s 44 legal rivers. We would test the resulting turn strategy by [fixing one seat at a time](../native/README.md) in a game that allows river bets. You can already [run this test with a forced river check-down](../README.md#measure-the-cost-against-best-play) as the shortcut. It measures what each player gives up by following the cheaper turn strategy.
 
 We solved [40 preselected turns](reference.csv) with river betting, before looking at any network predictions. Six flop groups, three pot types, 100–200 BB starting stacks. For each game, the two best replies put lower and upper bounds on the in-position game value. The width in BB is twice the mean unilateral gain, or `2 × pot × exploitability_pct / 100`.
 
