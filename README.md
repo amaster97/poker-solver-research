@@ -2,7 +2,7 @@
 
 Give the solver a board, two ranges and a set of bet sizes. It returns action frequencies and expected values for each hand. You can solve from the flop, turn or river with discounted CFR (DCFR) and compare it with logit quantal response equilibrium (QRE) on the river.
 
-[Game inputs and limits](native/README.md) · [River QRE example](studies/river.md) · [Noncommercial license](LICENSE)
+[Game inputs and limits](native/README.md) · [35-river study](samples/README.md) · [River QRE example](studies/river.md) · [Noncommercial license](LICENSE)
 
 ## How river betting changes a turn decision
 

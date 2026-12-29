@@ -1,5 +1,7 @@
 # What changes a hand’s value?
 
+[Main README](../README.md) · [Rust postflop solver](../native/README.md) · [Full-range river example](../README.md#try-a-full-range-river) · [River QRE study](../studies/river.md)
+
 On 35 rivers, removing the option to bet moved hand values more than switching from discounted CFR to 1% logit QRE. That held for both players on every board.
 
 The [preflop grids](#how-often-does-a-limp-go-unraised) below assume a river check-down. They use a separate set of games, so the 35 rivers give us no estimate of the error in those grids.
@@ -8,7 +10,7 @@ Run `python samples/replay.py` to [recheck the arithmetic](replay.py) from the C
 
 ## Keeping the option to bet
 
-![For all 70 observations, the change from removing river betting exceeds even the largest change from switching to 1% QRE. Median changes are 0.4808, 0.0252 and 0.0054 BB for check-down, QRE and earlier stopping respectively.](river-change.svg)
+![For all 70 observations, the change from removing river betting exceeds even the largest change from switching to 1% QRE. Median changes are 0.4808, 0.0252 and 0.0054 BB for check-down, QRE and earlier stopping respectively.](river_change.png)
 
 | Alternative to 20,000-step DCFR | Median absolute change | Board-seat comparisons outside limits |
 |---|---:|---:|
