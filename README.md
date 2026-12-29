@@ -1,8 +1,33 @@
 # A Rust postflop solver for heads-up no-limit hold’em
 
-Give the solver a board, two ranges and a set of bet sizes. It returns action frequencies and expected values for each hand. You can solve from the flop, turn or river with discounted CFR (DCFR) and compare it with logit quantal response equilibrium (QRE) on the river.
+Give the solver a board, two ranges and a set of bet sizes. It returns action frequencies and expected values for each hand. You can solve from the flop, turn or river with discounted CFR (DCFR) and compare it with agent logit quantal response equilibrium (QRE) on the river.
 
-[Game inputs and limits](native/README.md) · [35-river study](samples/README.md) · [River QRE example](studies/river.md) · [Noncommercial license](LICENSE)
+[Game inputs and limits](native/README.md) · [35-river study](samples/README.md) · [River value-net prep](studies/neural.md) · [River QRE example](studies/river.md) · [Noncommercial license](LICENSE)
+
+## What skipping river betting costs across 35 full-range rivers
+
+When solving deep preflop or turn trees on a laptop, a common shortcut to save memory and runtime is to stop at the turn and evaluate rivers by showdown equity (forced check-down). Across [70 board-seat observations](samples/river_values.csv) (35 rivers × 2 seats, 4 BB pot, 98 BB behind), removing river betting moved hand values far more than stopping DCFR early or switching to 1% logit QRE.
+
+![For all 70 observations, the change from removing river betting exceeds even the largest change from switching to 1% QRE. Median changes are 0.4808, 0.0252 and 0.0054 BB for check-down, QRE and earlier stopping respectively.](samples/river_change.png)
+
+| Alternative to 20,000-step DCFR | Median absolute change | Board-seat comparisons outside limits |
+|---|---:|---:|
+| Remove river betting | 0.4808 BB | 70 of 70 |
+| Agent logit QRE at 1% | 0.0252 BB | 17 of 70 |
+| DCFR with the earlier stop (1,500 iters) | 0.0054 BB | 1 of 70 |
+
+Every check-down observation shifted EVs more than the largest 1% QRE shift (**0.147 BB min** vs. **0.087 BB max**), with zero overlap. Run `python samples/replay.py` to recheck all counts and medians from the CSV, read the [full 35-river breakdown and preflop grids](samples/README.md), or see the [pre-training river value-network study](studies/neural.md).
+
+## Try a full-range river
+
+On T♦ 9♦ 4♠ 2♣ J♥, each seat gets all **1,081 legal hands** with equal starting weights. The [betting tree](native/examples/wide.json) has 20 decisions, with half-pot and pot-sized bets, a 3× raise and all-in. Build and run with Rust 1.85+:
+
+```sh
+cargo build --release --locked --manifest-path native/Cargo.toml
+native/target/release/postflop native/examples/wide.json --dcfr 200
+```
+
+After 200 iterations, how much could one player gain by switching to a best response? In our run the answer averaged **0.0117 BB** across the two seats in a 10 BB pot. Add `--json` to inspect individual hands.
 
 ## How river betting changes a turn decision
 
@@ -18,7 +43,7 @@ Skipping river betting makes the tree smaller. How much does it cost to take tha
 
 First solve the turn with a forced river check-down. Then restore river betting, lock **one player’s turn strategy** across their whole range and solve again. The opponent can adjust immediately. Both players can adapt on every river. Repeat with the other seat locked.
 
-Build and run the comparison from the repository root with Rust 1.85+ and Python 3.11+.
+Run the comparison from the repository root with Rust 1.85+ and Python 3.11+:
 
 ```sh
 cargo build --release --locked --manifest-path native/Cargo.toml
@@ -43,21 +68,11 @@ IP can secure the full 10 BB pot with river betting. Against one IP strategy, ev
 python native/turn_proof.py
 ```
 
-## Try a full-range river
-
-On T♦ 9♦ 4♠ 2♣ J♥, each seat gets all **1,081 legal hands** with equal starting weights. The [betting tree](native/examples/wide.json) has 20 decisions, with half-pot and pot-sized bets, a 3× raise and all-in.
-
-```sh
-native/target/release/postflop native/examples/wide.json --dcfr 200
-```
-
-After 200 iterations, how much could one player gain by switching to a best response? In our run the answer averaged **0.0117 BB** across the two seats in a 10 BB pot. Add `--json` to inspect individual hands.
-
 ## Explore the code
 
 - [Rust engine](native/README.md) · Up to 32 hands per seat on the flop, 128 on the turn and 1,081 on the river, subject to tree size.
 - [Three ways to solve a logit equilibrium](studies/river.md) · See how solving the wrong equation to a residual of 10⁻¹⁵ can leave an action frequency off by 25.6 percentage points.
-- [Two games, 2,706 identical neural inputs](studies/neural.md) · Reproduce a problem we caught before training a river value network. A 1 BB minimum changed the available bets across stack depths.
+- [Two games, 2,706 identical neural inputs](studies/neural.md) · Reproduce a problem caught before training a river value network (1 BB minimum changing legal bets across equal SPRs) and inspect the 40-turn reference set.
 - [35 rivers and two preflop grids](samples/README.md) · Inspect how the river approximation affects hand values and see two decisions from one starting chart. [Earlier experiments](studies/README.md) cover flop sampling and QRE runtime.
 
 ## Verify the results
