@@ -1,6 +1,6 @@
 # What changes a hand’s value?
 
-[Main README](../README.md) · [Rust postflop solver](../native/README.md) · [Full-range river example](../README.md#try-a-full-range-river) · [River QRE study](../studies/river.md)
+[Main README](../README.md) · [Rust postflop solver](../native/README.md) · [Full-range river example](../README.md#try-a-full-range-river) · [River value-net prep](../studies/neural.md) · [River QRE study](../studies/river.md)
 
 On 35 rivers, removing the option to bet moved hand values more than switching from discounted CFR to 1% logit QRE. That held for both players on every board.
 
